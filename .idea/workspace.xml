@@ -4,10 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="рабочая версия с интеграцей smtp">
-      <change afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/SmtpIntegrationTest.java" afterDir="false" />
+    <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="add Dockerfile">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/static/app.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/static/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/static/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserControllerTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,7 +38,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="Step2.kafka_implementation" />
+        <entry key="$PROJECT_DIR$" value="master" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -46,8 +52,8 @@
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/kerillio/astonCourse.git&quot;,
-    &quot;accountId&quot;: &quot;01863dba-b134-41c8-ac15-7f12d2e4dec3&quot;
+    &quot;url&quot;: &quot;https://github.com/kerillio/astonCourse&quot;,
+    &quot;accountId&quot;: &quot;4949379b-87b1-4c6d-b96b-ec670da09464&quot;
   },
   &quot;recentNewPullRequestHead&quot;: {
     &quot;server&quot;: {
@@ -60,67 +66,70 @@
     &quot;repository&quot;: &quot;astonCourse&quot;
   }
 }</component>
+  <component name="HttpClientOnboardingState">{
+  &quot;isOnboardingCommentShown&quot;: true
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000000000001" />
-      <entry key="MS500" value="1.0010054102377286" />
-      <entry key="S2" value="1.178143324086411" />
-      <entry key="S5" value="1.5439026209008517" />
-      <entry key="S10" value="2.1020532424075498" />
-      <entry key="S30" value="3.7187538103200564" />
-      <entry key="S60" value="4.644058324304367" />
-      <entry key="M2" value="5.256834538481601" />
-      <entry key="M5" value="5.685347690501391" />
-      <entry key="M10" value="5.839617412356969" />
-      <entry key="M15" value="5.89242185899798" />
-      <entry key="M30" value="5.981089119471001" />
-      <entry key="H1" value="7.77712786326889" />
-      <entry key="H2" value="30.36777680702535" />
-      <entry key="H4" value="124.71892107993862" />
-      <entry key="D1" value="668.0522002538868" />
-      <entry key="W1" value="1457.783206073252" />
+      <entry key="MS100" value="4.105967565011551E-4" />
+      <entry key="MS500" value="0.229702247473977" />
+      <entry key="S2" value="1.0507105892507325" />
+      <entry key="S5" value="1.5300527866721596" />
+      <entry key="S10" value="1.746237571329736" />
+      <entry key="S30" value="1.9108116002020872" />
+      <entry key="S60" value="1.9586580885613134" />
+      <entry key="M2" value="2.1364204463818814" />
+      <entry key="M5" value="3.5440301067910953" />
+      <entry key="M10" value="5.606265822779356" />
+      <entry key="M15" value="7.0825246980937075" />
+      <entry key="M30" value="11.120350301508699" />
+      <entry key="H1" value="27.2839979298561" />
+      <entry key="H2" value="77.09027372590633" />
+      <entry key="H4" value="182.22769941796065" />
+      <entry key="D1" value="818.9460200232097" />
+      <entry key="W1" value="1723.0925168708907" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="3.830022464156425E-9" />
-      <entry key="MS500" value="0.02076942696353263" />
-      <entry key="S2" value="0.5316150642996579" />
-      <entry key="S5" value="1.9390661848465807" />
-      <entry key="S10" value="3.987373467878166" />
-      <entry key="S30" value="7.536040469130376" />
-      <entry key="S60" value="9.055565044265006" />
-      <entry key="M2" value="9.966758602462642" />
-      <entry key="M5" value="10.57089355222584" />
-      <entry key="M10" value="10.782707625967808" />
-      <entry key="M15" value="10.854537193180732" />
-      <entry key="M30" value="10.943947232177958" />
-      <entry key="H1" value="12.115732848920645" />
-      <entry key="H2" value="30.50415989416904" />
-      <entry key="H4" value="114.48975653259639" />
-      <entry key="D1" value="563.2910726319454" />
-      <entry key="W1" value="1015.813671037535" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000001509561984" />
+      <entry key="S60" value="1.0003885308205465" />
+      <entry key="M2" value="1.0197111851634184" />
+      <entry key="M5" value="1.2079146517060566" />
+      <entry key="M10" value="1.4559814186911977" />
+      <entry key="M15" value="1.5937337910813436" />
+      <entry key="M30" value="2.214871533442003" />
+      <entry key="H1" value="11.37142959323345" />
+      <entry key="H2" value="51.49765427610941" />
+      <entry key="H4" value="144.29171619752566" />
+      <entry key="D1" value="685.1929867255228" />
+      <entry key="W1" value="1242.33322074098" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="6.9719980944766055E-6" />
-      <entry key="MS500" value="0.10042474155456815" />
-      <entry key="S2" value="1.0795615066586657" />
-      <entry key="S5" value="2.959895867509317" />
-      <entry key="S10" value="5.631302952089453" />
-      <entry key="S30" value="10.973284536515708" />
-      <entry key="S60" value="13.52862528239414" />
-      <entry key="M2" value="15.128700380569214" />
-      <entry key="M5" value="16.21574312977295" />
-      <entry key="M10" value="16.60162604058096" />
-      <entry key="M15" value="16.733057597815936" />
-      <entry key="M30" value="16.91799578006736" />
-      <entry key="H1" value="19.888412536207987" />
-      <entry key="H2" value="60.86391141250524" />
-      <entry key="H4" value="239.19239237580985" />
-      <entry key="D1" value="1231.32927219883" />
-      <entry key="W1" value="2473.5928153586033" />
+      <entry key="MS100" value="0.02159631152684982" />
+      <entry key="MS500" value="0.6910038547301532" />
+      <entry key="S2" value="1.8736008707197371" />
+      <entry key="S5" value="2.4547419631849343" />
+      <entry key="S10" value="2.7077769633156072" />
+      <entry key="S30" value="2.8978060788387396" />
+      <entry key="S60" value="2.9525016343843595" />
+      <entry key="M2" value="3.152399218753348" />
+      <entry key="M5" value="4.748688518604006" />
+      <entry key="M10" value="7.059456347271837" />
+      <entry key="M15" value="8.673966441832793" />
+      <entry key="M30" value="13.333299077022115" />
+      <entry key="H1" value="38.64928815359669" />
+      <entry key="H2" value="128.5733072268725" />
+      <entry key="H4" value="326.498551009347" />
+      <entry key="D1" value="1504.1220312221621" />
+      <entry key="W1" value="2965.420890980513" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
-    <option name="selectedTabId" value="CurrentFile" />
+    <option name="selectedTabId" value="SECURITY_PROBLEMS_TAB" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
@@ -149,6 +158,11 @@
     "JUnit.RepositryIntegrationTest.createAndUpdateName.executor": "Run",
     "JUnit.RepositryIntegrationTest.executor": "Run",
     "JUnit.SmtpIntegrationTest.executor": "Run",
+    "JUnit.UserControllerTest.executor": "Run",
+    "JUnit.UserControllerTest.shouldDeleteUserAndReturn204NoContent.executor": "Run",
+    "JUnit.UserControllerTest.shouldReturn404WhenUserIsNotFound.executor": "Run",
+    "JUnit.UserControllerTest.shouldSearchUserByName.executor": "Run",
+    "JUnit.UserControllerTest.shouldUpdateUserAndReturn200.executor": "Run",
     "JUnit.UserDaoImplTest.executor": "Run",
     "JUnit.UserDaoImplTest.saveAndFindUser.executor": "Run",
     "JUnit.UserServiceTest.create_ShouldCreateAndReturnDto.executor": "Run",
@@ -194,7 +208,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Spring Boot.Main.executor": "Run",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "Step2.kafka__implementation",
+    "git-widget-placeholder": "WEB__REST__implementing",
     "git.auto.fetch.suggestion.counter": "2",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
@@ -207,7 +221,7 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "Docker"
+    "settings.editor.selected.configurable": "preferences.keymap"
   },
   "keyToStringList": {
     "DatabaseDriversLRU": [
@@ -220,7 +234,7 @@
       <recent name="F:\IdeaProjects\astonCourse\src\main\resources\META-INF" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.SmtpIntegrationTest">
+  <component name="RunManager" selected="JUnit.UserControllerTest.shouldReturn404WhenUserIsNotFound">
     <configuration name="RepositoryIntegrationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="astonCourse" />
       <extension name="coverage">
@@ -236,7 +250,7 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="RepositoryIntegrationTest.createAndDeleteUser" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="SmtpIT" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="astonCourse" />
       <extension name="coverage">
         <pattern>
@@ -245,41 +259,8 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="Step2.Module2" />
-      <option name="MAIN_CLASS_NAME" value="Step2.Module2.RepositoryIntegrationTest" />
-      <option name="METHOD_NAME" value="createAndDeleteUser" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="RepositoryIntegrationTest.createAndFindManyByAge" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="astonCourse" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Step2.Module2.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="Step2.Module2" />
-      <option name="MAIN_CLASS_NAME" value="Step2.Module2.RepositoryIntegrationTest" />
-      <option name="METHOD_NAME" value="createAndFindManyByAge" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="RepositoryIntegrationTest.createAndFindManyByName" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="astonCourse" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Step2.Module2.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="Step2.Module2" />
-      <option name="MAIN_CLASS_NAME" value="Step2.Module2.RepositoryIntegrationTest" />
-      <option name="METHOD_NAME" value="createAndFindManyByName" />
-      <option name="TEST_OBJECT" value="method" />
+      <option name="MAIN_CLASS_NAME" value="Step2.Module2.SmtpIT" />
+      <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -295,6 +276,85 @@
       <option name="PACKAGE_NAME" value="Step2.Module2" />
       <option name="MAIN_CLASS_NAME" value="Step2.Module2.SmtpIntegrationTest" />
       <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserControllerTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="astonCourse" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Step2.Module2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="Step2.Module2" />
+      <option name="MAIN_CLASS_NAME" value="Step2.Module2.UserControllerTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserControllerTest.shouldDeleteUserAndReturn204NoContent" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="astonCourse" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Step2.Module2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="Step2.Module2" />
+      <option name="MAIN_CLASS_NAME" value="Step2.Module2.UserControllerTest" />
+      <option name="METHOD_NAME" value="shouldDeleteUserAndReturn204NoContent" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserControllerTest.shouldReturn404WhenUserIsNotFound" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="astonCourse" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Step2.Module2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="Step2.Module2" />
+      <option name="MAIN_CLASS_NAME" value="Step2.Module2.UserControllerTest" />
+      <option name="METHOD_NAME" value="shouldReturn404WhenUserIsNotFound" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserControllerTest.shouldSearchUserByName" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="astonCourse" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Step2.Module2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="Step2.Module2" />
+      <option name="MAIN_CLASS_NAME" value="Step2.Module2.UserControllerTest" />
+      <option name="METHOD_NAME" value="shouldSearchUserByName" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserControllerTest.shouldUpdateUserAndReturn200" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="astonCourse" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Step2.Module2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="Step2.Module2" />
+      <option name="MAIN_CLASS_NAME" value="Step2.Module2.UserControllerTest" />
+      <option name="METHOD_NAME" value="shouldUpdateUserAndReturn200" />
+      <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -357,19 +417,19 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="JUnit.SmtpIntegrationTest" />
-        <item itemvalue="Docker.docker-compose.yml: Compose Deployment" />
-        <item itemvalue="JUnit.RepositoryIntegrationTest" />
-        <item itemvalue="JUnit.RepositoryIntegrationTest.createAndFindManyByAge" />
-        <item itemvalue="JUnit.RepositoryIntegrationTest.createAndFindManyByName" />
+        <item itemvalue="JUnit.UserControllerTest.shouldUpdateUserAndReturn200" />
+        <item itemvalue="JUnit.UserControllerTest.shouldSearchUserByName" />
+        <item itemvalue="JUnit.UserControllerTest.shouldReturn404WhenUserIsNotFound" />
+        <item itemvalue="JUnit.UserControllerTest.shouldDeleteUserAndReturn204NoContent" />
+        <item itemvalue="JUnit.UserControllerTest" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
       </set>
     </attachedChunks>
   </component>
@@ -413,7 +473,12 @@
     <MESSAGE value="UserService покрыт юнит-тестами" />
     <MESSAGE value="UserRepository покрыт интеграционными тестами" />
     <MESSAGE value="рабочая версия с интеграцей smtp" />
-    <option name="LAST_COMMIT_MESSAGE" value="рабочая версия с интеграцей smtp" />
+    <MESSAGE value="integration test renamed to IT" />
+    <MESSAGE value="added EmailProducerService Mock to test" />
+    <MESSAGE value="added Postgres container" />
+    <MESSAGE value="edited docker-compose.yml" />
+    <MESSAGE value="add Dockerfile" />
+    <option name="LAST_COMMIT_MESSAGE" value="add Dockerfile" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
