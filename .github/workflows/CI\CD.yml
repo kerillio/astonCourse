@@ -9,7 +9,7 @@ on:
 jobs:
   unit-tests:
     name: Unit Tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -26,7 +26,7 @@ jobs:
 
   integration-tests:
     name: Integration Tests (Testcontainers)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: unit-tests # Запускается только после успешных unit-тестов
     steps:
       - name: Checkout code
@@ -49,3 +49,24 @@ jobs:
           name: failsafe-reports
           path: target/failsafe-reports/
           retention-days: 7
+
+          # ЭТАП 2: Деплой на сервер (CD) — запустится ТОЛЬКО если этап 'test' прошел успешно
+  deploy:
+    name: Deploy to Server
+    needs: integration-tests
+    if: github.ref == 'refs/heads/master' && github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Connect via SSH and redeploy main-service
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ secrets.SERVER_HOST }}
+          username: ${{ secrets.SERVER_USER }}
+          key: ${{ secrets.SERVER_SSH_KEY }}
+          script: |
+            set -e
+            cd ~/project-deploy/astonCourse
+            git pull origin main
+            cd ~/project-deploy
+            docker compose up -d --build astonCourse
+            docker image prune -f
