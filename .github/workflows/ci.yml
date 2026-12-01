@@ -22,7 +22,7 @@ jobs:
           cache: 'maven'
 
       - name: Run unit tests
-        run: ./mvn test
+        run: mvn test
 
   integration-tests:
     name: Integration Tests (Testcontainers)
@@ -33,7 +33,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set up JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           java-version: '21'
           distribution: 'temurin'
@@ -41,11 +41,11 @@ jobs:
 
       - name: Run integration tests
         # -Dtest=false отключает повторный прогон unit-тестов на фазе verify
-        run: ./mvn verify -Dtest=false -DfailIfNoTests=false
+        run: mvn verify -Dtest=false -DfailIfNoTests=false
 
       - name: Upload test reports
         if: always() # Сохранит отчёты даже при падении тестов
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: failsafe-reports
           path: target/failsafe-reports/
