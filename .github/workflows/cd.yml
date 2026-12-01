@@ -1,0 +1,31 @@
+name: CD Deploy
+
+on:
+  workflow_run:
+    workflows: ["Java CI with Integration Tests"] # Имя должно строго совпадать с 'name:' из ci.yml
+    types:
+      - completed
+
+jobs:
+  deploy:
+    name: Deploy to Server
+    # Запускаем только если CI завершился успешно и это был push в main
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Connect via SSH and redeploy
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ secrets.SERVER_HOST }}
+          username: ${{ secrets.SERVER_USER }}
+          key: ${{ secrets.SERVER_SSH_KEY }}
+          script: |
+            set -e
+            cd ~/project-deploy/astonCourse
+            git pull origin master
+            cd ~/project-deploy
+            docker compose up -d --build main-service
+            docker image prune -f
