@@ -5,6 +5,7 @@ import Step2.Module2.DTO.UserUpdateDto;
 import Step2.Module2.DTO.UserViewDto;
 import Step2.Module2.Models.User;
 import Step2.Module2.Repository.UserRepository;
+import Step2.Module2.Service.EmailProducerService;
 import Step2.Module2.Service.UserService;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
@@ -23,6 +24,9 @@ public class UserServiceTest {
 
     @Mock
     private UserRepository userRepository;
+
+    @Mock
+    private EmailProducerService emailProducerService;
 
     @InjectMocks
     private UserService userService;
