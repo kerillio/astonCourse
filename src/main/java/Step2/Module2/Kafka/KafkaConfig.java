@@ -10,7 +10,7 @@ public class KafkaConfig {
 
     @Bean
     public NewTopic testTopic() {
-        return TopicBuilder.name("test-topic")
+        return TopicBuilder.name("email-topic")
                 .partitions(1)
                 .replicas(1)
                 .build();

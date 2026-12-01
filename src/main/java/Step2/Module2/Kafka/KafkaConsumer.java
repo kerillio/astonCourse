@@ -6,7 +6,7 @@ import org.springframework.stereotype.Service;
 @Service
 public class KafkaConsumer {
 
-    @KafkaListener(topics = "test-topic", groupId = "study-group")
+    @KafkaListener(topics = "email-topic", groupId = "study-group")
     public void consume(String message) {
         System.out.println(">>>Arrived from Kafka: " + message);
     }
