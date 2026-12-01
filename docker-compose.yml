@@ -57,7 +57,7 @@ services:
     restart: unless-stopped
 
   email-service:
-    build: ./email-service # Укажите точное имя папки со вторым репозиторием
+    build: ./email-notif-microservice # Укажите точное имя папки со вторым репозиторием
     container_name: email-service
     environment:
       KAFKA_BOOTSTRAP_SERVERS: kafka:9092
