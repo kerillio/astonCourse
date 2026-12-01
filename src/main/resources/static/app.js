@@ -1,6 +1,5 @@
 const API_URL = '/api/users';
 
-// Привязываем обработчики к статическим элементам страницы
 document.getElementById('save-btn').addEventListener('click', saveUser);
 document.getElementById('cancel-btn').addEventListener('click', resetForm);
 document.getElementById('search').addEventListener('input', loadUsers);
@@ -20,16 +19,17 @@ async function loadUsers() {
             <td>${user.id}</td>
             <td></td>
             <td></td>
-            <td><strong>${user.role || 'USER'}</strong></td>
+            <td></td>
             <td>
                 <button class="btn-edit">Изменить</button>
                 <button class="btn-delete">Удалить</button>
             </td>
         `;
 
-        // Безопасная вставка текста (защита от XSS)
+        // Заполняем колонки безопасным способом через textContent
         tr.children[1].textContent = user.name;
         tr.children[2].textContent = user.email;
+        tr.children[3].textContent = user.age ?? '';
 
         tr.querySelector('.btn-edit').addEventListener('click', () => prepareEdit(user));
         tr.querySelector('.btn-delete').addEventListener('click', () => deleteUser(user.id));
@@ -41,19 +41,21 @@ async function loadUsers() {
 // 2. Создание или обновление пользователя
 async function saveUser() {
     const id = document.getElementById('user-id').value;
+    const ageRaw = document.getElementById('age').value.trim();
+
     const userPayload = {
         name: document.getElementById('name').value.trim(),
         email: document.getElementById('email').value.trim(),
-        role: document.getElementById('role').value
+        age: ageRaw ? Number(ageRaw) : null
     };
 
-    if (!userPayload.name || !userPayload.email) {
-        showToast('❌ Заполните имя и email', '#dc2626');
+    if (!userPayload.name || !userPayload.email || !userPayload.age || userPayload.age <= 0) {
+        showToast('❌ Заполните имя, email и корректный возраст', '#dc2626');
         return;
     }
 
     const httpMethod = id ? 'PUT' : 'POST';
-    const targetUrl = id ? `${API_URL}/${id}` : API_URL;
+    const targetUrl = id ? `${API_URL}/id/${id}` : API_URL;
 
     const response = await fetch(targetUrl, {
         method: httpMethod,
@@ -80,7 +82,7 @@ function prepareEdit(user) {
     document.getElementById('user-id').value = user.id;
     document.getElementById('name').value = user.name;
     document.getElementById('email').value = user.email;
-    document.getElementById('role').value = user.role || 'USER';
+    document.getElementById('age').value = user.age ?? '';
     document.getElementById('cancel-btn').classList.remove('hidden');
 }
 
@@ -88,7 +90,7 @@ function prepareEdit(user) {
 async function deleteUser(id) {
     if (!confirm(`Вы уверены, что хотите удалить пользователя #${id}?`)) return;
 
-    const response = await fetch(`${API_URL}/${id}`, { method: 'DELETE' });
+    const response = await fetch(`${API_URL}/id/${id}`, { method: 'DELETE' });
 
     if (response.ok) {
         showToast('🗑️ Пользователь удален, письмо отправлено в Kafka', '#4b5563');
@@ -98,13 +100,13 @@ async function deleteUser(id) {
     }
 }
 
-// Сброс формы в исходное состояние
+// Сброс формы
 function resetForm() {
     document.getElementById('form-title').textContent = 'Создать пользователя';
     document.getElementById('user-id').value = '';
     document.getElementById('name').value = '';
     document.getElementById('email').value = '';
-    document.getElementById('role').value = 'USER';
+    document.getElementById('age').value = '';
     document.getElementById('cancel-btn').classList.add('hidden');
 }
 
@@ -114,5 +116,4 @@ function showToast(text, color) {
     toast.style.color = color;
 }
 
-// Первичная загрузка таблицы при открытии страницы
 loadUsers();
