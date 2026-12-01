@@ -68,5 +68,5 @@ jobs:
             cd ~/project-deploy/astonCourse
             git pull origin master
             cd ~/project-deploy
-            docker compose up -d --build astonCourse
+            docker compose up -d --build main-service
             docker image prune -f
