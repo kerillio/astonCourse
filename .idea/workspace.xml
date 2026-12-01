@@ -4,9 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="fixing">
+    <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="fixing application.properties">
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/logback.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/logback.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/static/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/app.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16,6 +21,7 @@
   <component name="DatabaseLocalColorSettings">
     <colors>
       <entry key="0029cb52-3d1d-4d3b-b3bf-4b21234b7cf1" value="" />
+      <entry key="26e0b106-07c0-4648-8de0-926633142600" value="" />
     </colors>
   </component>
   <component name="FileTemplateManagerImpl">
@@ -64,61 +70,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000114047946826" />
-      <entry key="MS500" value="1.1026638375940083" />
-      <entry key="S2" value="1.5661366095013625" />
-      <entry key="S5" value="1.8201944301503852" />
-      <entry key="S10" value="2.0466152659575636" />
-      <entry key="S30" value="2.4990059133655596" />
-      <entry key="S60" value="2.7134893594494858" />
-      <entry key="M2" value="2.8465417347127584" />
-      <entry key="M5" value="3.0302977275197795" />
-      <entry key="M10" value="3.8828932876484097" />
-      <entry key="M15" value="5.094105400248107" />
-      <entry key="M30" value="9.067233185733661" />
-      <entry key="H1" value="23.165911234748645" />
-      <entry key="H2" value="69.28200758522485" />
-      <entry key="H4" value="171.97322811824836" />
-      <entry key="D1" value="811.7041301844706" />
-      <entry key="W1" value="1722.9974517241694" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000081618040473" />
+      <entry key="S5" value="1.0139504290920018" />
+      <entry key="S10" value="1.1863724693920323" />
+      <entry key="S30" value="2.4511017216672624" />
+      <entry key="S60" value="3.7601177392558003" />
+      <entry key="M2" value="5.06547447478994" />
+      <entry key="M5" value="7.142133995347229" />
+      <entry key="M10" value="9.231097478090389" />
+      <entry key="M15" value="10.565802006374057" />
+      <entry key="M30" value="13.350099796629864" />
+      <entry key="H1" value="20.1748002581093" />
+      <entry key="H2" value="49.124287309104105" />
+      <entry key="H4" value="135.3234375747149" />
+      <entry key="D1" value="780.5928107745623" />
+      <entry key="W1" value="1726.4212232935688" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="7.775624167042091E-237" />
-      <entry key="S5" value="3.599930400295046E-95" />
-      <entry key="S10" value="5.999941999965538E-48" />
-      <entry key="S30" value="1.8171150119481718E-16" />
-      <entry key="S60" value="1.3485277238930832E-8" />
-      <entry key="M2" value="1.183921127484875E-4" />
-      <entry key="M5" value="0.03220879552058197" />
-      <entry key="M10" value="0.2377524221320762" />
-      <entry key="M15" value="0.47613326653647975" />
-      <entry key="M30" value="1.2106118312492418" />
-      <entry key="H1" value="8.407042695489034" />
-      <entry key="H2" value="44.27938093810362" />
-      <entry key="H4" value="133.79763763365304" />
-      <entry key="D1" value="676.6240290139222" />
-      <entry key="W1" value="1240.1017320227581" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="3.2860278666217428E-170" />
+      <entry key="S10" value="2.427736685954797E-85" />
+      <entry key="S30" value="9.770326102775009E-29" />
+      <entry key="S60" value="1.3954687681220986E-14" />
+      <entry key="M2" value="1.6700815870423582E-7" />
+      <entry key="M5" value="0.0030007546362943475" />
+      <entry key="M10" value="0.08402713660522734" />
+      <entry key="M15" value="0.2660183112795408" />
+      <entry key="M30" value="0.9254954356019159" />
+      <entry key="H1" value="3.4350975302279476" />
+      <entry key="H2" value="22.8682296799311" />
+      <entry key="H4" value="93.99970919126899" />
+      <entry key="D1" value="637.9526435955468" />
+      <entry key="W1" value="1231.9019832725564" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.952649014349445" />
-      <entry key="MS500" value="1.092297558600401" />
-      <entry key="S2" value="1.5627281673544837" />
-      <entry key="S5" value="1.818080293465077" />
-      <entry key="S10" value="2.043887986623173" />
-      <entry key="S30" value="2.4964827973155974" />
-      <entry key="S60" value="2.711813799112823" />
-      <entry key="M2" value="2.845691515696679" />
-      <entry key="M5" value="3.0619969935860034" />
-      <entry key="M10" value="4.11997233986576" />
-      <entry key="M15" value="5.569407394499836" />
-      <entry key="M30" value="10.276720091529379" />
-      <entry key="H1" value="31.56837784569264" />
-      <entry key="H2" value="113.54879846803833" />
-      <entry key="H4" value="305.7515092644574" />
-      <entry key="D1" value="1488.3113944100735" />
-      <entry key="W1" value="2963.094345598795" />
+      <entry key="MS100" value="7.0204746294012E-6" />
+      <entry key="MS500" value="0.09316939917493251" />
+      <entry key="S2" value="0.5524872605794863" />
+      <entry key="S5" value="0.8003554430813007" />
+      <entry key="S10" value="1.0584898367354116" />
+      <entry key="S30" value="2.3713396314103132" />
+      <entry key="S60" value="3.702778276303421" />
+      <entry key="M2" value="5.02882626404176" />
+      <entry key="M5" value="7.126152925143972" />
+      <entry key="M10" value="9.303344516093961" />
+      <entry key="M15" value="10.82288836884591" />
+      <entry key="M30" value="14.270117003118605" />
+      <entry key="H1" value="23.60578367039584" />
+      <entry key="H2" value="71.98494226542988" />
+      <entry key="H4" value="229.30903084420626" />
+      <entry key="D1" value="1418.5295660491638" />
+      <entry key="W1" value="2958.3183898960624" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -201,7 +207,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Spring Boot.Main.executor": "Run",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "#17 on WEB__REST__implementing",
+    "git-widget-placeholder": "#20 on WEB__REST__implementing",
     "git.auto.fetch.suggestion.counter": "2",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
@@ -227,7 +233,7 @@
       <recent name="F:\IdeaProjects\astonCourse\src\main\resources\META-INF" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.UserControllerTest.shouldReturn404WhenUserIsNotFound">
+  <component name="RunManager" selected="Spring Boot.Main">
     <configuration name="RepositoryIntegrationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="astonCourse" />
       <extension name="coverage">
@@ -472,7 +478,10 @@
     <MESSAGE value="edited docker-compose.yml" />
     <MESSAGE value="add Dockerfile" />
     <MESSAGE value="fixing" />
-    <option name="LAST_COMMIT_MESSAGE" value="fixing" />
+    <MESSAGE value="fixing main" />
+    <MESSAGE value="fixing docker-compose.yml" />
+    <MESSAGE value="fixing application.properties" />
+    <option name="LAST_COMMIT_MESSAGE" value="fixing application.properties" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

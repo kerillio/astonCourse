@@ -15,7 +15,7 @@ public class Main {
 
 
     public static void main(String[] args) {
-        ConfigurableApplicationContext context = SpringApplication.run(Main.class, args);
+        SpringApplication.run(Main.class, args);
 //        screenHistory.addLast(context.getBean("mainScreen", Screen.class));
 //        boolean exit = false;
 //        while (!exit) {

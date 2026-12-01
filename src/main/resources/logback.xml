@@ -42,7 +42,7 @@
 
     <!-- Корневой логгер для всего приложения и остальных библиотек -->
     <root level="INFO">
-<!--        <appender-ref ref="CONSOLE" />-->
+        <appender-ref ref="CONSOLE" />
         <appender-ref ref="FILE" />
     </root>
 
