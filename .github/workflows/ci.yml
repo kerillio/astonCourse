@@ -22,7 +22,7 @@ jobs:
           cache: 'maven'
 
       - name: Run unit tests
-        run: ./mvnw test
+        run: ./mvn test
 
   integration-tests:
     name: Integration Tests (Testcontainers)
@@ -41,7 +41,7 @@ jobs:
 
       - name: Run integration tests
         # -Dtest=false отключает повторный прогон unit-тестов на фазе verify
-        run: ./mvnw verify -Dtest=false -DfailIfNoTests=false
+        run: ./mvn verify -Dtest=false -DfailIfNoTests=false
 
       - name: Upload test reports
         if: always() # Сохранит отчёты даже при падении тестов
