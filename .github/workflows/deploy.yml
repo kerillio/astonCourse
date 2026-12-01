@@ -16,8 +16,8 @@ jobs:
           key: ${{ secrets.SERVER_SSH_KEY }}
           script: |
             set -e
-            cd ~/project-deploy/main-service
+            cd ~/project-deploy/astonCourse 
             git pull origin main
             cd ~/project-deploy
-            docker compose up -d --build main-service
+            docker compose up -d --build astonCourse 
             docker image prune -f
