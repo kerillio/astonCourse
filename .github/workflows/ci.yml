@@ -40,8 +40,7 @@ jobs:
           cache: 'maven'
 
       - name: Run integration tests
-        # -Dtest=false отключает повторный прогон unit-тестов на фазе verify
-        run: mvn verify -Dtest=false -DfailIfNoTests=false
+        run: mvn verify -Dsurefire.skip=true
 
       - name: Upload test reports
         if: always() # Сохранит отчёты даже при падении тестов
