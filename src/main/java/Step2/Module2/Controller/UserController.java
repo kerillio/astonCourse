@@ -6,6 +6,8 @@ import Step2.Module2.DTO.UserUpdateDto;
 import Step2.Module2.DTO.UserViewDto;
 import Step2.Module2.Models.User;
 import Step2.Module2.Service.UserService;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -18,7 +20,7 @@ import java.util.Optional;
 @RequestMapping("/api/users")
 public class UserController {
     private final UserService userService;
-
+    private static final Logger log = LoggerFactory.getLogger(UserController.class);
     public UserController(UserService userService) {
         this.userService = userService;
     }
@@ -29,6 +31,9 @@ public class UserController {
     public List<UserViewDto> getUsers() {
         return userService.findAll();
     }
+
+    @GetMapping("/search")
+    public List<UserViewDto> searchUsers(@RequestParam(required = false) String query){return userService.findByNameOrEmailContaining(query);}
 
     @GetMapping("/id/{id}")
     public UserViewDto getUser(@PathVariable Long id) {
@@ -51,6 +56,8 @@ public class UserController {
     }
 
 
+
+
     //Маппинг создания пользователей
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
@@ -59,7 +66,17 @@ public class UserController {
     }
 
     @PutMapping("/id/{id}")
-    public Optional<UserViewDto> updateUser(@PathVariable Long id, UserUpdateDto updateDto) {
+    public Optional<UserViewDto> updateUser(@PathVariable Long id, @RequestBody UserCreateDto createDto) {
+        log.info("пришло createDto: " + createDto.toString());
+
+        UserViewDto existingDto = userService.findUserById(id);
+        UserUpdateDto updateDto = new UserUpdateDto(
+                id,
+                createDto.name(),
+                createDto.email(),
+                createDto.age(),
+                existingDto.created_at()
+        );
         return userService.updateUser(updateDto);
     }
 

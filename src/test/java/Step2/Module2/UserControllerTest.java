@@ -93,11 +93,12 @@ public class UserControllerTest {
         user.setId(1L);
         UserViewDto responseDto = UserViewDto.fromEntity(user);
 
+        when(userService.findUserById(any(Long.class))).thenReturn(responseDto);
         when(userService.updateUser(any(UserUpdateDto.class))).thenReturn(Optional.of(responseDto));
 
-        mockMvc.perform(put("/api/users/id/{id}", 1L)
+        mockMvc.perform(put("/api/users/id/1")
                         .contentType(MediaType.APPLICATION_JSON)
-                        .contentType(objectMapper.writeValueAsString(responseDto)))
+                        .content(objectMapper.writeValueAsString(responseDto)))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.id").value(1))
                 .andExpect(jsonPath("$.name").value("kirill"));

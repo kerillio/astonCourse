@@ -7,7 +7,7 @@ document.getElementById('search').addEventListener('input', loadUsers);
 // 1. Загрузка и отрисовка списка пользователей
 async function loadUsers() {
     const searchQuery = document.getElementById('search').value;
-    const response = await fetch(`${API_URL}?search=${encodeURIComponent(searchQuery)}`);
+    const response = await fetch(`${API_URL}/search?query=${encodeURIComponent(searchQuery)}`);
     const users = await response.json();
 
     const tbody = document.getElementById('users-table');

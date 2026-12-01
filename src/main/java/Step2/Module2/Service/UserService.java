@@ -32,7 +32,7 @@ public class UserService {
     public Optional<UserViewDto> addUser(UserCreateDto dto) {
         if (dto.name().isEmpty()) {
             log.warn("user.name is empty");
-        } else if (dto.age() < 1) {
+        } else if (dto.age() != null && dto.age() < 1) {
             log.warn("Age is incorrect");
         } else if (dto.email().isEmpty() || !dto.email().contains("@")) {
             log.warn("Email is incorrect");
@@ -52,7 +52,8 @@ public class UserService {
 
     @Transactional
     public Optional<UserViewDto> updateUser (UserUpdateDto dto) {
-        if (dto.name().isEmpty()) {
+
+        if (dto.name()!=null && dto.name().isEmpty()) {
             log.warn("Name is empty");
         } else if (dto.age() < 0) {
             log.warn("Age is incorrect");
@@ -103,6 +104,12 @@ public class UserService {
             log.warn("name is empty");
             return null;
         } else return userRepository.findByName(name).stream().map(UserViewDto::fromEntity).toList();
+    }
+
+    public List<UserViewDto> findByNameOrEmailContaining(String str) {
+        if (str != null && !str.isEmpty()) {
+            return userRepository.findByNameOrEmailContaining(str).stream().map(UserViewDto::fromEntity).toList();
+        } else return findAll();
     }
 
     public List<UserViewDto> findUserByEmail(String email) {

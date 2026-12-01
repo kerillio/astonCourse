@@ -4,6 +4,7 @@ target/
 !**/src/test/**/target/
 **/src/main/java/Step2/Module2/logs/*
 .kotlin
+/.env
 
 ### IntelliJ IDEA ###
 .idea/modules.xml

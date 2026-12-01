@@ -5,13 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="fixing application.properties">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Kafka/KafkaConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Kafka/KafkaConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Kafka/KafkaConsumer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Kafka/KafkaConsumer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Repository/UserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Repository/UserRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/UserService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/logback.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/logback.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/static/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/static/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,7 +44,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="master" />
+        <entry key="$PROJECT_DIR$" value="WEB_REST_implementing" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -70,61 +77,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000081618040473" />
-      <entry key="S5" value="1.0139504290920018" />
-      <entry key="S10" value="1.1863724693920323" />
-      <entry key="S30" value="2.4511017216672624" />
-      <entry key="S60" value="3.7601177392558003" />
-      <entry key="M2" value="5.06547447478994" />
-      <entry key="M5" value="7.142133995347229" />
-      <entry key="M10" value="9.231097478090389" />
-      <entry key="M15" value="10.565802006374057" />
-      <entry key="M30" value="13.350099796629864" />
-      <entry key="H1" value="20.1748002581093" />
-      <entry key="H2" value="49.124287309104105" />
-      <entry key="H4" value="135.3234375747149" />
-      <entry key="D1" value="780.5928107745623" />
-      <entry key="W1" value="1726.4212232935688" />
+      <entry key="MS100" value="7.576080213838153E-9" />
+      <entry key="MS500" value="0.03312324911859001" />
+      <entry key="S2" value="0.7038623844670452" />
+      <entry key="S5" value="1.314980420724205" />
+      <entry key="S10" value="1.6212824303404367" />
+      <entry key="S30" value="1.8654148049830954" />
+      <entry key="S60" value="1.964567792311159" />
+      <entry key="M2" value="2.2841309422757785" />
+      <entry key="M5" value="5.732368946664033" />
+      <entry key="M10" value="15.693301004964184" />
+      <entry key="M15" value="24.9648889760561" />
+      <entry key="M30" value="43.764914338871314" />
+      <entry key="H1" value="65.28184978781772" />
+      <entry key="H2" value="97.9287035856468" />
+      <entry key="H4" value="175.06800515969874" />
+      <entry key="D1" value="825.6944445163888" />
+      <entry key="W1" value="1815.7961614617525" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="3.2860278666217428E-170" />
-      <entry key="S10" value="2.427736685954797E-85" />
-      <entry key="S30" value="9.770326102775009E-29" />
-      <entry key="S60" value="1.3954687681220986E-14" />
-      <entry key="M2" value="1.6700815870423582E-7" />
-      <entry key="M5" value="0.0030007546362943475" />
-      <entry key="M10" value="0.08402713660522734" />
-      <entry key="M15" value="0.2660183112795408" />
-      <entry key="M30" value="0.9254954356019159" />
-      <entry key="H1" value="3.4350975302279476" />
-      <entry key="H2" value="22.8682296799311" />
-      <entry key="H4" value="93.99970919126899" />
-      <entry key="D1" value="637.9526435955468" />
-      <entry key="W1" value="1231.9019832725564" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000000002" />
+      <entry key="S10" value="1.0000000160346678" />
+      <entry key="S30" value="1.0038477185436956" />
+      <entry key="S60" value="1.092824160968224" />
+      <entry key="M2" value="1.5425294501886313" />
+      <entry key="M5" value="4.276997031004778" />
+      <entry key="M10" value="9.901270708351671" />
+      <entry key="M15" value="14.390619901634206" />
+      <entry key="M30" value="22.675783839501907" />
+      <entry key="H1" value="31.34134381415819" />
+      <entry key="H2" value="46.907400217973326" />
+      <entry key="H4" value="101.50048983942627" />
+      <entry key="D1" value="638.1415138683243" />
+      <entry key="W1" value="1269.3133565010571" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="7.0204746294012E-6" />
-      <entry key="MS500" value="0.09316939917493251" />
-      <entry key="S2" value="0.5524872605794863" />
-      <entry key="S5" value="0.8003554430813007" />
-      <entry key="S10" value="1.0584898367354116" />
-      <entry key="S30" value="2.3713396314103132" />
-      <entry key="S60" value="3.702778276303421" />
-      <entry key="M2" value="5.02882626404176" />
-      <entry key="M5" value="7.126152925143972" />
-      <entry key="M10" value="9.303344516093961" />
-      <entry key="M15" value="10.82288836884591" />
-      <entry key="M30" value="14.270117003118605" />
-      <entry key="H1" value="23.60578367039584" />
-      <entry key="H2" value="71.98494226542988" />
-      <entry key="H4" value="229.30903084420626" />
-      <entry key="D1" value="1418.5295660491638" />
-      <entry key="W1" value="2958.3183898960624" />
+      <entry key="MS100" value="0.01260378468624899" />
+      <entry key="MS500" value="0.44486759406160215" />
+      <entry key="S2" value="1.4524811262363924" />
+      <entry key="S5" value="2.1845319107430954" />
+      <entry key="S10" value="2.5484681975117494" />
+      <entry key="S30" value="2.8427604726809523" />
+      <entry key="S60" value="3.0410889365335274" />
+      <entry key="M2" value="3.8102113971153293" />
+      <entry key="M5" value="9.980577376880886" />
+      <entry key="M10" value="25.555352608846665" />
+      <entry key="M15" value="39.315251969211964" />
+      <entry key="M30" value="66.40707693018722" />
+      <entry key="H1" value="96.59951440531671" />
+      <entry key="H2" value="144.81906737211187" />
+      <entry key="H4" value="276.55181881083627" />
+      <entry key="D1" value="1463.8198099371766" />
+      <entry key="W1" value="3085.104536534575" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -144,6 +151,9 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.Main.executor": "Run",
+    "Docker.docker-compose.yml.kafka: Compose Deployment.executor": "Run",
+    "Docker.docker-compose.yml.main-service: Compose Deployment.executor": "Run",
+    "Docker.docker-compose.yml.postgres: Compose Deployment.executor": "Run",
     "Docker.docker-compose.yml: Compose Deployment.executor": "Run",
     "JUnit.RepositoryIntegrationTest.createAndDeleteUser.executor": "Run",
     "JUnit.RepositoryIntegrationTest.createAndFindManyByAge.executor": "Run",
@@ -207,7 +217,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Spring Boot.Main.executor": "Run",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "#20 on WEB__REST__implementing",
+    "git-widget-placeholder": "fixing-app.js",
     "git.auto.fetch.suggestion.counter": "2",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
@@ -249,21 +259,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="SmtpIT" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="astonCourse" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Step2.Module2.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="Step2.Module2" />
-      <option name="MAIN_CLASS_NAME" value="Step2.Module2.SmtpIT" />
-      <option name="TEST_OBJECT" value="class" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="SmtpIntegrationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="astonCourse" />
       <extension name="coverage">
@@ -290,38 +285,6 @@
       <option name="PACKAGE_NAME" value="Step2.Module2" />
       <option name="MAIN_CLASS_NAME" value="Step2.Module2.UserControllerTest" />
       <option name="TEST_OBJECT" value="class" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="UserControllerTest.shouldDeleteUserAndReturn204NoContent" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="astonCourse" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Step2.Module2.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="Step2.Module2" />
-      <option name="MAIN_CLASS_NAME" value="Step2.Module2.UserControllerTest" />
-      <option name="METHOD_NAME" value="shouldDeleteUserAndReturn204NoContent" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="UserControllerTest.shouldReturn404WhenUserIsNotFound" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="astonCourse" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Step2.Module2.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="Step2.Module2" />
-      <option name="MAIN_CLASS_NAME" value="Step2.Module2.UserControllerTest" />
-      <option name="METHOD_NAME" value="shouldReturn404WhenUserIsNotFound" />
-      <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -414,13 +377,52 @@
       </deployment>
       <method v="2" />
     </configuration>
+    <configuration name="docker-compose.yml.kafka: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
+      <deployment type="docker-compose.yml">
+        <settings>
+          <option name="services">
+            <list>
+              <option value="kafka" />
+            </list>
+          </option>
+          <option name="sourceFilePath" value="docker-compose.yml" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration name="docker-compose.yml.main-service: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
+      <deployment type="docker-compose.yml">
+        <settings>
+          <option name="services">
+            <list>
+              <option value="main-service" />
+            </list>
+          </option>
+          <option name="sourceFilePath" value="docker-compose.yml" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration name="docker-compose.yml.postgres: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
+      <deployment type="docker-compose.yml">
+        <settings>
+          <option name="services">
+            <list>
+              <option value="postgres" />
+            </list>
+          </option>
+          <option name="sourceFilePath" value="docker-compose.yml" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Docker.docker-compose.yml.kafka: Compose Deployment" />
+        <item itemvalue="Docker.docker-compose.yml.main-service: Compose Deployment" />
+        <item itemvalue="Docker.docker-compose.yml.postgres: Compose Deployment" />
         <item itemvalue="JUnit.UserControllerTest.shouldUpdateUserAndReturn200" />
         <item itemvalue="JUnit.UserControllerTest.shouldSearchUserByName" />
-        <item itemvalue="JUnit.UserControllerTest.shouldReturn404WhenUserIsNotFound" />
-        <item itemvalue="JUnit.UserControllerTest.shouldDeleteUserAndReturn204NoContent" />
-        <item itemvalue="JUnit.UserControllerTest" />
       </list>
     </recent_temporary>
   </component>
