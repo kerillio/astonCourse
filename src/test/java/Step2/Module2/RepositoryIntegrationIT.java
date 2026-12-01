@@ -4,7 +4,6 @@ package Step2.Module2;
 import Step2.Module2.DTO.UserViewDto;
 import Step2.Module2.Models.User;
 import Step2.Module2.Repository.UserRepository;
-import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -24,7 +23,7 @@ import java.util.Optional;
 @SpringBootTest
 @Testcontainers
 @ActiveProfiles("test")
-public class RepositoryIntegrationTest {
+public class RepositoryIntegrationIT {
 
     @Container
     @ServiceConnection

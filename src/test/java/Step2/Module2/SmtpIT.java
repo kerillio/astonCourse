@@ -39,7 +39,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 @TestPropertySource(
         properties = {"spring.kafka.bootstrap-servers=${spring.embedded.kafka.brokers}"}
 )
-public class SmtpIntegrationTest {
+public class SmtpIT {
 
     @Autowired
     private ObjectMapper objectMapper;
