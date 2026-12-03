@@ -337,15 +337,15 @@ public class UserServiceTest {
         Mockito.when(userRepository.findById(1L)).thenReturn(Optional.of(user1));
 
         //Assert
-        UserViewDto finalResult = userService.findUserById(1L);
+        UserViewDto finalResult = userService.findUserById(1L).get();
         Assertions.assertEquals(expectedUser, finalResult);
     }
 
     @Test
     void find_InvalidIdException() {
         //Assert
-        UserViewDto finalResult = userService.findUserById(-1L);
-        Assertions.assertNull(finalResult);
+        Optional<UserViewDto> finalResult = userService.findUserById(-1L);
+        Assertions.assertTrue(finalResult.isEmpty());
         Mockito.verifyNoInteractions(userRepository);
     }
 

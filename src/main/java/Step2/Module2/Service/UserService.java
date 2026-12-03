@@ -92,11 +92,14 @@ public class UserService {
         return userRepository.findAll().stream().map(UserViewDto::fromEntity).toList();
     }
 
-    public UserViewDto findUserById(Long id) {
+    public Optional<UserViewDto> findUserById(Long id) {
         if (id > 0) {
             Optional<User> foundUser = userRepository.findById(id);
-            return foundUser.map(UserViewDto::fromEntity).orElse(null);
-        } else return null;
+            if (foundUser.isPresent()) {
+                return Optional.of(UserViewDto.fromEntity(foundUser.get()));
+            }
+        }
+        return Optional.empty();
     }
 
     public List<UserViewDto> findUserByName(String name) {
