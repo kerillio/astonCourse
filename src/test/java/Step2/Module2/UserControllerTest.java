@@ -93,7 +93,7 @@ public class UserControllerTest {
         user.setId(1L);
         UserViewDto responseDto = UserViewDto.fromEntity(user);
 
-        when(userService.findUserById(any(Long.class))).thenReturn(responseDto);
+        when(userService.findUserById(any(Long.class))).thenReturn(Optional.of(responseDto));
         when(userService.updateUser(any(UserUpdateDto.class))).thenReturn(Optional.of(responseDto));
 
         mockMvc.perform(put("/api/users/id/1")

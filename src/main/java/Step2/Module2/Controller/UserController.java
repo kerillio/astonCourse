@@ -36,8 +36,9 @@ public class UserController {
     public List<UserViewDto> searchUsers(@RequestParam(required = false) String query){return userService.findByNameOrEmailContaining(query);}
 
     @GetMapping("/id/{id}")
-    public UserViewDto getUser(@PathVariable Long id) {
+    public Optional<UserViewDto> getUser(@PathVariable Long id) {
         return userService.findUserById(id);
+
     }
 
     @GetMapping("/name/{name}")
@@ -69,15 +70,20 @@ public class UserController {
     public Optional<UserViewDto> updateUser(@PathVariable Long id, @RequestBody UserCreateDto createDto) {
         log.info("пришло createDto: " + createDto.toString());
 
-        UserViewDto existingDto = userService.findUserById(id);
-        UserUpdateDto updateDto = new UserUpdateDto(
-                id,
-                createDto.name(),
-                createDto.email(),
-                createDto.age(),
-                existingDto.created_at()
-        );
-        return userService.updateUser(updateDto);
+        Optional<UserViewDto> existingDto = userService.findUserById(id);
+        UserUpdateDto updateDto;
+        if (existingDto.isPresent()) {
+            updateDto = new UserUpdateDto(
+                    id,
+                    createDto.name(),
+                    createDto.email(),
+                    createDto.age(),
+                    existingDto.get().created_at()
+            );
+            return userService.updateUser(updateDto);
+        } return Optional.empty();
+
+
     }
 
     @DeleteMapping("/id/{id}")

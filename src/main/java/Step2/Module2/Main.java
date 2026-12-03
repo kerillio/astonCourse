@@ -1,6 +1,5 @@
 package Step2.Module2;
 
-import Step2.Module2.UI.*;
 import Step2.Module2.Config.AppConfiguration;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -11,7 +10,6 @@ import java.util.LinkedList;
 
 @SpringBootApplication
 public class Main {
-    private static LinkedList<Screen> screenHistory = new LinkedList<>();
 
 
     public static void main(String[] args) {
