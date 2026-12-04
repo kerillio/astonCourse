@@ -1,5 +1,8 @@
 package Step2.Module2;
 
+import Step2.Module2.Controller.UserController;
+import Step2.Module2.Controller.UserController.BadRequestException;
+import Step2.Module2.Controller.UserController.NotFoundException;
 import Step2.Module2.DTO.UserCreateDto;
 import Step2.Module2.DTO.UserUpdateDto;
 import Step2.Module2.DTO.UserViewDto;
@@ -15,6 +18,7 @@ import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.Mockito;
 import org.mockito.junit.jupiter.MockitoExtension;
+import org.springframework.test.context.bean.override.mockito.MockitoBean;
 
 import java.util.List;
 import java.util.Optional;
@@ -25,8 +29,8 @@ public class UserServiceTest {
     @Mock
     private UserRepository userRepository;
 
-    @Mock
-    private EmailProducerService emailProducerService;
+//    @Mock
+//    private EmailProducerService emailProducerService;
 
     @InjectMocks
     private UserService userService;
@@ -42,7 +46,7 @@ public class UserServiceTest {
         Mockito.when(userRepository.save(ArgumentMatchers.any(User.class))).thenReturn(newUser);
 
         //Сохраняем пользователя
-        UserViewDto savedDto = userService.addUser(newUserDto).get();
+        UserViewDto savedDto = userService.addUser(newUserDto);
 
         //Проверка
         Assertions.assertEquals(expectedDto, savedDto, "got - " + expectedDto.toString() + " : " + savedDto.toString());
@@ -53,11 +57,10 @@ public class UserServiceTest {
         //Подготовка данных
         UserCreateDto newUserDto = new UserCreateDto("", "ivan@example.com", 26);
 
-        //Пытаемся сохранить пользователя
-        Optional<UserViewDto> savedDto = userService.addUser(newUserDto);
-
         //Проверка
-        Assertions.assertEquals(Optional.empty(), savedDto);
+        Assertions.assertThrows(UserController.BadRequestException.class, () -> {
+            userService.addUser(newUserDto);
+        });
         Mockito.verifyNoInteractions(userRepository);
 
     }
@@ -67,11 +70,10 @@ public class UserServiceTest {
         //Подготовка данных
         UserCreateDto newUserDto = new UserCreateDto("Ivan", "", 26);
 
-        //Пытаемся сохранить пользователя
-        Optional<UserViewDto> savedDto = userService.addUser(newUserDto);
-
         //Проверка
-        Assertions.assertEquals(Optional.empty(), savedDto);
+        Assertions.assertThrows(UserController.BadRequestException.class, () -> {
+            userService.addUser(newUserDto);
+        });
         Mockito.verifyNoInteractions(userRepository);
     }
 
@@ -80,11 +82,10 @@ public class UserServiceTest {
         //Подготовка данных
         UserCreateDto newUserDto = new UserCreateDto("Ivan", "ivanexample.com", 26);
 
-        //Пытаемся сохранить пользователя
-        Optional<UserViewDto> savedDto = userService.addUser(newUserDto);
-
         //Проверка
-        Assertions.assertEquals(Optional.empty(), savedDto);
+        Assertions.assertThrows(UserController.BadRequestException.class, () -> {
+            userService.addUser(newUserDto);
+        });
         Mockito.verifyNoInteractions(userRepository);
     }
 
@@ -93,11 +94,10 @@ public class UserServiceTest {
         //Подготовка данных
         UserCreateDto newUserDto = new UserCreateDto("Ivan", "ivanexample.com", -1);
 
-        //Пытаемся сохранить пользователя
-        Optional<UserViewDto> savedDto = userService.addUser(newUserDto);
-
         //Проверка
-        Assertions.assertEquals(Optional.empty(), savedDto);
+        Assertions.assertThrows(UserController.BadRequestException.class, () -> {
+            userService.addUser(newUserDto);
+        });
         Mockito.verifyNoInteractions(userRepository);
     }
 
@@ -127,7 +127,7 @@ public class UserServiceTest {
                 existingUser.getEmail(),
                 existingUser.getAge(),
                 existingUser.getCreated_at()
-        )).get();
+        ));
 
         //проверка значений
         Assertions.assertEquals(newUserDto, savedDto);
@@ -160,7 +160,7 @@ public class UserServiceTest {
                 "Alex@email.com",
                 existingUser.getAge(),
                 existingUser.getCreated_at()
-        )).get();
+        ));
 
         //проверка значений
         Assertions.assertEquals(newUserDto, savedDto);
@@ -177,17 +177,16 @@ public class UserServiceTest {
         existingUser.setAge(26);
         existingUser.setEmail("Ivan@example.com");
 
-        //Обновляем пользователя
-        Optional<UserViewDto> savedDto = userService.updateUser(new UserUpdateDto(
-                existingUser.getId(),
-                "",
-                existingUser.getEmail(),
-                existingUser.getAge(),
-                existingUser.getCreated_at()
-        ));
-
         //проверка значений
-        Assertions.assertEquals(Optional.empty(), savedDto);
+        Assertions.assertThrows(BadRequestException.class, () -> {
+            userService.updateUser(new UserUpdateDto(
+                    existingUser.getId(),
+                    "",
+                    existingUser.getEmail(),
+                    existingUser.getAge(),
+                    existingUser.getCreated_at()
+            ));
+        });
         Mockito.verifyNoInteractions(userRepository);
 
     }
@@ -201,17 +200,17 @@ public class UserServiceTest {
         existingUser.setAge(26);
         existingUser.setEmail("Ivan@example.com");
 
-        //Обновляем пользователя
-        Optional<UserViewDto> savedDto = userService.updateUser(new UserUpdateDto(
-                existingUser.getId(),
-                existingUser.getName(),
-                "",
-                existingUser.getAge(),
-                existingUser.getCreated_at()
-        ));
 
         //проверка значений
-        Assertions.assertEquals(Optional.empty(), savedDto);
+        Assertions.assertThrows(BadRequestException.class, () -> {
+            userService.updateUser(new UserUpdateDto(
+                    existingUser.getId(),
+                    existingUser.getName(),
+                    "",
+                    existingUser.getAge(),
+                    existingUser.getCreated_at()
+            ));
+        });
         Mockito.verifyNoInteractions(userRepository);
 
     }
@@ -225,17 +224,16 @@ public class UserServiceTest {
         existingUser.setAge(26);
         existingUser.setEmail("Ivan@example.com");
 
-        //Обновляем пользователя
-        Optional<UserViewDto> savedDto = userService.updateUser(new UserUpdateDto(
-                existingUser.getId(),
-                existingUser.getName(),
-                "Ivanexample.com",
-                existingUser.getAge(),
-                existingUser.getCreated_at()
-        ));
-
         //проверка значений
-        Assertions.assertEquals(Optional.empty(), savedDto);
+        Assertions.assertThrows(BadRequestException.class, () -> {
+            userService.updateUser(new UserUpdateDto(
+                    existingUser.getId(),
+                    existingUser.getName(),
+                    "Ivanexample.com",
+                    existingUser.getAge(),
+                    existingUser.getCreated_at()
+            ));
+        });
         Mockito.verifyNoInteractions(userRepository);
 
     }
@@ -249,17 +247,16 @@ public class UserServiceTest {
         existingUser.setAge(26);
         existingUser.setEmail("Ivan@example.com");
 
-        //Обновляем пользователя
-        Optional<UserViewDto> savedDto = userService.updateUser(new UserUpdateDto(
-                existingUser.getId(),
-                existingUser.getName(),
-                existingUser.getEmail(),
-                -1,
-                existingUser.getCreated_at()
-        ));
-
         //проверка значений
-        Assertions.assertEquals(Optional.empty(), savedDto);
+        Assertions.assertThrows(BadRequestException.class, () -> {
+            userService.updateUser(new UserUpdateDto(
+                    existingUser.getId(),
+                    existingUser.getName(),
+                    existingUser.getEmail(),
+                    -1,
+                    existingUser.getCreated_at()
+            ));
+        });
         Mockito.verifyNoInteractions(userRepository);
     }
 
@@ -316,8 +313,9 @@ public class UserServiceTest {
     @Test
     void find_InvalidNameException() {
         //Assert
-        List<UserViewDto> finalResult = userService.findUserByName("");
-        Assertions.assertNull(finalResult);
+        Assertions.assertThrows(BadRequestException.class, () -> {
+            userService.findUserByName("");
+        });
         Mockito.verifyNoInteractions(userRepository);
     }
 
@@ -337,15 +335,16 @@ public class UserServiceTest {
         Mockito.when(userRepository.findById(1L)).thenReturn(Optional.of(user1));
 
         //Assert
-        UserViewDto finalResult = userService.findUserById(1L).get();
+        UserViewDto finalResult = userService.findUserById(1L);
         Assertions.assertEquals(expectedUser, finalResult);
     }
 
     @Test
     void find_InvalidIdException() {
         //Assert
-        Optional<UserViewDto> finalResult = userService.findUserById(-1L);
-        Assertions.assertTrue(finalResult.isEmpty());
+        Assertions.assertThrows(BadRequestException.class, () -> {
+            userService.removeUserById(-1L);
+        });
         Mockito.verifyNoInteractions(userRepository);
     }
 
@@ -379,16 +378,18 @@ public class UserServiceTest {
     @Test
     void find_InvalidEmailException() {
         //Assert
-        List<UserViewDto> finalResult = userService.findUserByEmail("");
-        Assertions.assertNull(finalResult);
+        Assertions.assertThrows(BadRequestException.class, () -> {
+            userService.findUserByEmail("");
+        });
         Mockito.verifyNoInteractions(userRepository);
     }
 
     @Test
     void find_IncorrectEmailException() {
         //Assert
-        List<UserViewDto> finalResult = userService.findUserByEmail("ivanexample.com");
-        Assertions.assertNull(finalResult);
+        Assertions.assertThrows(BadRequestException.class, () -> {
+            userService.findUserByEmail("ivanexample.com");
+        });
         Mockito.verifyNoInteractions(userRepository);
     }
 
@@ -419,24 +420,29 @@ public class UserServiceTest {
     }
 
     @Test
-    void find_InvalidEageException() {
+    void find_InvalidAgeException() {
         //Assert
-        List<UserViewDto> finalResult = userService.findUserByAge(0);
-        Assertions.assertNull(finalResult);
+        Assertions.assertThrows(BadRequestException.class, () -> {
+           userService.findUserByAge(0);
+        });
         Mockito.verifyNoInteractions(userRepository);
     }
 
     @Test
     void remove_InvalidIdException() {
         //Assert
-        userService.removeUserById(0L);
+        Assertions.assertThrows(BadRequestException.class, () -> {
+            userService.removeUserById(0L);
+        });
         Mockito.verifyNoInteractions(userRepository);
     }
 
     @Test
     void remove_NullPointerException() {
         //Assert
-        userService.removeUserById(null);
+        Assertions.assertThrows(BadRequestException.class, () -> {
+            userService.removeUserById(null);
+        });
         Mockito.verifyNoInteractions(userRepository);
     }
 

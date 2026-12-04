@@ -4,22 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="fix controller test">
-      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" />
+    <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="fix root path">
+      <change afterPath="$PROJECT_DIR$/.idea/remote-targets.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/HATEOAS_assembler/UserModelAssembler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Config/AppConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Config/AppConfiguration.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/DTO/UserViewDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/DTO/UserViewDto.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/UserService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/UI/CreateUserScreen.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/UI/ExitScreen.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/UI/MainScreen.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/UI/RemoveUserScreen.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/UI/Screen.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/UI/UserFindScreen.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/UI/UserInfoUpdateScreen.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/static/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/app.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserControllerTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserServiceTest.java" afterDir="false" />
     </list>
@@ -41,15 +37,15 @@
         <option value="Interface" />
         <option value="Python Script" />
         <option value="Record" />
-        <option value="Class" />
         <option value="Yaml OpenAPI version 3.1" />
+        <option value="Class" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="fix-update-and-search" />
+        <entry key="$PROJECT_DIR$" value="springdoc-implementaion" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -82,61 +78,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0159135310394837E-17" />
-      <entry key="MS500" value="3.993800851031484E-4" />
-      <entry key="S2" value="0.15221275778957633" />
-      <entry key="S5" value="0.6209690310157443" />
-      <entry key="S10" value="1.0831545107562592" />
-      <entry key="S30" value="1.7499072212498863" />
-      <entry key="S60" value="2.164615936699745" />
-      <entry key="M2" value="2.5635913639281" />
-      <entry key="M5" value="3.7319421649302273" />
-      <entry key="M10" value="7.103624729963071" />
-      <entry key="M15" value="10.60359491863571" />
-      <entry key="M30" value="19.181234013827513" />
-      <entry key="H1" value="37.41181023054336" />
-      <entry key="H2" value="84.69461886878051" />
-      <entry key="H4" value="180.92855573562926" />
-      <entry key="D1" value="889.626977773846" />
-      <entry key="W1" value="1986.5224745985033" />
+      <entry key="MS100" value="1.0000336274758195" />
+      <entry key="MS500" value="1.1307300850090756" />
+      <entry key="S2" value="2.012919429657848" />
+      <entry key="S5" value="3.3440812477791257" />
+      <entry key="S10" value="4.35700215943398" />
+      <entry key="S30" value="5.467848206282921" />
+      <entry key="S60" value="5.996384339967853" />
+      <entry key="M2" value="6.533703264634902" />
+      <entry key="M5" value="11.523998259331664" />
+      <entry key="M10" value="25.457579906454228" />
+      <entry key="M15" value="38.409845867042286" />
+      <entry key="M30" value="66.12325401572707" />
+      <entry key="H1" value="100.42682760805894" />
+      <entry key="H2" value="161.89623097237143" />
+      <entry key="H4" value="288.08673396845876" />
+      <entry key="D1" value="1129.776324421946" />
+      <entry key="W1" value="2405.858833062036" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0001123275940704" />
-      <entry key="MS500" value="1.1622173458673979" />
-      <entry key="S2" value="1.6346354430099024" />
-      <entry key="S5" value="1.833699861094453" />
-      <entry key="S10" value="1.9130716626281057" />
-      <entry key="S30" value="1.9701412139426813" />
-      <entry key="S60" value="1.9849579457219289" />
-      <entry key="M2" value="1.9941101872407063" />
-      <entry key="M5" value="2.225138879068664" />
-      <entry key="M10" value="3.4118596066039815" />
-      <entry key="M15" value="5.219525330145435" />
-      <entry key="M30" value="11.789155739238833" />
-      <entry key="H1" value="24.203977557250244" />
-      <entry key="H2" value="46.46231185786345" />
-      <entry key="H4" value="93.37549534822368" />
-      <entry key="D1" value="617.2223334839435" />
-      <entry key="W1" value="1324.9823484324008" />
+      <entry key="MS100" value="7.75885873103638E-257" />
+      <entry key="MS500" value="7.114572248440896E-52" />
+      <entry key="S2" value="2.6069386184066484E-13" />
+      <entry key="S5" value="1.5067659830681169E-5" />
+      <entry key="S10" value="0.006340951062141426" />
+      <entry key="S30" value="0.378454445149892" />
+      <entry key="S60" value="1.0630492638432816" />
+      <entry key="M2" value="1.8064171341186728" />
+      <entry key="M5" value="3.4673598378804615" />
+      <entry key="M10" value="9.814998566791555" />
+      <entry key="M15" value="19.135929844522085" />
+      <entry key="M30" value="47.770021435112795" />
+      <entry key="H1" value="92.34402904140329" />
+      <entry key="H2" value="162.05911312467532" />
+      <entry key="H4" value="269.7475595665861" />
+      <entry key="D1" value="897.002240206434" />
+      <entry key="W1" value="1738.8712179105878" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.1955814179529E-4" />
-      <entry key="MS500" value="0.16465947057357663" />
-      <entry key="S2" value="0.7932518014210224" />
-      <entry key="S5" value="1.564763567325234" />
-      <entry key="S10" value="2.3241539426483735" />
-      <entry key="S30" value="3.3139484616033266" />
-      <entry key="S60" value="3.8053246871139086" />
-      <entry key="M2" value="4.300276580418835" />
-      <entry key="M5" value="5.816223564458813" />
-      <entry key="M10" value="10.427167553283294" />
-      <entry key="M15" value="15.752904752112016" />
-      <entry key="M30" value="30.92071033194272" />
-      <entry key="H1" value="61.58121881231598" />
-      <entry key="H2" value="131.13255640610117" />
-      <entry key="H4" value="274.2847308704179" />
-      <entry key="D1" value="1506.8329939540486" />
-      <entry key="W1" value="3311.4995533484826" />
+      <entry key="MS100" value="4.4312501309313687E-4" />
+      <entry key="MS500" value="0.2268838085600165" />
+      <entry key="S2" value="1.272504712650002" />
+      <entry key="S5" value="2.8296329298009435" />
+      <entry key="S10" value="4.0384296083017945" />
+      <entry key="S30" value="5.700588866614602" />
+      <entry key="S60" value="6.966856636863766" />
+      <entry key="M2" value="8.283590012222254" />
+      <entry key="M5" value="14.95729285975751" />
+      <entry key="M10" value="35.23444881628227" />
+      <entry key="M15" value="57.50143019409188" />
+      <entry key="M30" value="113.84477344549529" />
+      <entry key="H1" value="192.72766183113703" />
+      <entry key="H2" value="323.9169867463626" />
+      <entry key="H4" value="557.7997973573301" />
+      <entry key="D1" value="2026.7569125738617" />
+      <entry key="W1" value="4144.72353694092" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -153,106 +149,117 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.Dockerfile.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.docker-compose.yml.kafka: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.docker-compose.yml.main-service: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.docker-compose.yml.postgres: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.docker-compose.yml: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.RepositoryIntegrationTest.createAndDeleteUser.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.RepositoryIntegrationTest.createAndFindManyByAge.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.RepositoryIntegrationTest.createAndFindManyByName.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.RepositoryIntegrationTest.createAndUpdateEmail.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.RepositoryIntegrationTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.RepositoryIntegrationTest.invalidIdException.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.RepositoryIntegrationTest.invalidNameException.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.RepositryIntegrationTest.createAndFindUser.executor&quot;: &quot;Debug&quot;,
-    &quot;JUnit.RepositryIntegrationTest.createAndUpdateEmail.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.RepositryIntegrationTest.createAndUpdateName.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.RepositryIntegrationTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.SmtpIntegrationTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserControllerTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserControllerTest.shouldDeleteUserAndReturn204NoContent.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserControllerTest.shouldReturn404WhenUserIsNotFound.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserControllerTest.shouldSearchUserByName.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserControllerTest.shouldUpdateUserAndReturn200.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserDaoImplTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserDaoImplTest.saveAndFindUser.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.create_ShouldCreateAndReturnDto.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.emptyNameReturnEmptyOptional.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.find_IncorrectEmailException.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.find_InvalidEageException.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.find_InvalidEmailException.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.find_InvalidNameException.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.find_findAll.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.find_findByAge.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.find_findByEmail.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.find_findById.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.find_findByName.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.incorrectAge_ReturnEmptyOptional.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.remove_InvalidIdException.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.remove_NullPointerException.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.update_EmptyEmailException.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.update_EmptyNameException.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.update_InvalidAgeException.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.update_InvalidEmailException.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.update_UpdateEmailReturnNewDto.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.UserServiceTest.update_UpdateNameReturnNewDto.executor&quot;: &quot;Run&quot;,
-    &quot;Json OpenAPI version 3&quot;: &quot;Yaml OpenAPI version 3.1&quot;,
-    &quot;Maven.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Maven.UserDaoImplTest.executor&quot;: &quot;Run&quot;,
-    &quot;Maven.UserDaoImplTest.saveAndUpdateUser.executor&quot;: &quot;Run&quot;,
-    &quot;Maven.UserServiceTest.executor&quot;: &quot;Run&quot;,
-    &quot;Maven.astonCourse [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.astonCourse [compile].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.astonCourse [deploy].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.astonCourse [process-test-classes].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.astonCourse [test].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.astonCourse [validate].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.astonCourse [verify].executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
-    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
-    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;Spring Boot.Main.executor&quot;: &quot;Run&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;fix-controller-tests&quot;,
-    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;2&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_directory_selection&quot;: &quot;F:/IdeaProjects/astonCourse/src/main/java&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Docker.Dockerfile.executor": "Run",
+    "Docker.docker-compose.yml.kafka: Compose Deployment.executor": "Run",
+    "Docker.docker-compose.yml.main-service: Compose Deployment.executor": "Run",
+    "Docker.docker-compose.yml.postgres: Compose Deployment.executor": "Run",
+    "Docker.docker-compose.yml: Compose Deployment.executor": "Run",
+    "JUnit.RepositoryIntegrationIT.executor": "Run",
+    "JUnit.RepositoryIntegrationTest.createAndDeleteUser.executor": "Run",
+    "JUnit.RepositoryIntegrationTest.createAndFindManyByAge.executor": "Run",
+    "JUnit.RepositoryIntegrationTest.createAndFindManyByName.executor": "Run",
+    "JUnit.RepositoryIntegrationTest.createAndUpdateEmail.executor": "Run",
+    "JUnit.RepositoryIntegrationTest.executor": "Run",
+    "JUnit.RepositoryIntegrationTest.invalidIdException.executor": "Run",
+    "JUnit.RepositoryIntegrationTest.invalidNameException.executor": "Run",
+    "JUnit.RepositryIntegrationTest.createAndFindUser.executor": "Debug",
+    "JUnit.RepositryIntegrationTest.createAndUpdateEmail.executor": "Run",
+    "JUnit.RepositryIntegrationTest.createAndUpdateName.executor": "Run",
+    "JUnit.RepositryIntegrationTest.executor": "Run",
+    "JUnit.SmtpIT.executor": "Run",
+    "JUnit.SmtpIntegrationTest.executor": "Run",
+    "JUnit.UserControllerTest.executor": "Run",
+    "JUnit.UserControllerTest.shouldDeleteUserAndReturn204NoContent.executor": "Run",
+    "JUnit.UserControllerTest.shouldReturn404WhenUserIsNotFound.executor": "Run",
+    "JUnit.UserControllerTest.shouldSearchUserByName.executor": "Run",
+    "JUnit.UserControllerTest.shouldUpdateUserAndReturn200.executor": "Run",
+    "JUnit.UserDaoImplTest.executor": "Run",
+    "JUnit.UserDaoImplTest.saveAndFindUser.executor": "Run",
+    "JUnit.UserServiceTest.add_emptyName_ReturnEmptyOptional.executor": "Run",
+    "JUnit.UserServiceTest.create_ShouldCreateAndReturnDto.executor": "Run",
+    "JUnit.UserServiceTest.emptyNameReturnEmptyOptional.executor": "Run",
+    "JUnit.UserServiceTest.executor": "Run",
+    "JUnit.UserServiceTest.find_IncorrectEmailException.executor": "Run",
+    "JUnit.UserServiceTest.find_InvalidEageException.executor": "Run",
+    "JUnit.UserServiceTest.find_InvalidEmailException.executor": "Run",
+    "JUnit.UserServiceTest.find_InvalidNameException.executor": "Run",
+    "JUnit.UserServiceTest.find_findAll.executor": "Run",
+    "JUnit.UserServiceTest.find_findByAge.executor": "Run",
+    "JUnit.UserServiceTest.find_findByEmail.executor": "Run",
+    "JUnit.UserServiceTest.find_findById.executor": "Run",
+    "JUnit.UserServiceTest.find_findByName.executor": "Run",
+    "JUnit.UserServiceTest.incorrectAge_ReturnEmptyOptional.executor": "Run",
+    "JUnit.UserServiceTest.remove_InvalidIdException.executor": "Run",
+    "JUnit.UserServiceTest.remove_NullPointerException.executor": "Run",
+    "JUnit.UserServiceTest.update_EmptyEmailException.executor": "Run",
+    "JUnit.UserServiceTest.update_EmptyNameException.executor": "Run",
+    "JUnit.UserServiceTest.update_InvalidAgeException.executor": "Run",
+    "JUnit.UserServiceTest.update_InvalidEmailException.executor": "Run",
+    "JUnit.UserServiceTest.update_UpdateEmailReturnNewDto.executor": "Run",
+    "JUnit.UserServiceTest.update_UpdateNameReturnNewDto.executor": "Run",
+    "Json OpenAPI version 3": "Yaml OpenAPI version 3.1",
+    "Maven.Main.executor": "Run",
+    "Maven.UserDaoImplTest.executor": "Run",
+    "Maven.UserDaoImplTest.saveAndUpdateUser.executor": "Run",
+    "Maven.UserServiceTest.executor": "Run",
+    "Maven.astonCourse [clean].executor": "Run",
+    "Maven.astonCourse [compile].executor": "Run",
+    "Maven.astonCourse [deploy].executor": "Run",
+    "Maven.astonCourse [process-test-classes].executor": "Run",
+    "Maven.astonCourse [test].executor": "Run",
+    "Maven.astonCourse [validate].executor": "Run",
+    "Maven.astonCourse [verify].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.Main.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "git.auto.fetch.suggestion.counter": "2",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_directory_selection": "F:/IdeaProjects/astonCourse/src/main/java",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.archetype.catalogs"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;DatabaseDriversLRU&quot;: [
-      &quot;postgresql&quot;
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql"
     ]
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="F:\IdeaProjects\astonCourse\src\main\resources" />
       <recent name="F:\IdeaProjects\astonCourse\src\main\resources\META-INF" />
     </key>
   </component>
-  <component name="RunManager" selected="Spring Boot.Main">
-    <configuration name="RepositoryIntegrationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="JUnit.SmtpIT">
+    <configuration name="email-service" type="Application" factoryName="Application">
+      <module name="astonCourse" />
+      <target name="&lt;none&gt;:&lt;none&gt;" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../email-notif-microservice" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RepositoryIntegrationIT" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="astonCourse" />
       <extension name="coverage">
         <pattern>
@@ -261,13 +268,13 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="Step2.Module2" />
-      <option name="MAIN_CLASS_NAME" value="Step2.Module2.RepositoryIntegrationTest" />
+      <option name="MAIN_CLASS_NAME" value="Step2.Module2.RepositoryIntegrationIT" />
       <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="SmtpIntegrationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="SmtpIT" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="astonCourse" />
       <extension name="coverage">
         <pattern>
@@ -276,7 +283,7 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="Step2.Module2" />
-      <option name="MAIN_CLASS_NAME" value="Step2.Module2.SmtpIntegrationTest" />
+      <option name="MAIN_CLASS_NAME" value="Step2.Module2.SmtpIT" />
       <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -297,7 +304,7 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="UserControllerTest.shouldSearchUserByName" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="UserServiceTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="astonCourse" />
       <extension name="coverage">
         <pattern>
@@ -306,14 +313,13 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="Step2.Module2" />
-      <option name="MAIN_CLASS_NAME" value="Step2.Module2.UserControllerTest" />
-      <option name="METHOD_NAME" value="shouldSearchUserByName" />
-      <option name="TEST_OBJECT" value="method" />
+      <option name="MAIN_CLASS_NAME" value="Step2.Module2.UserServiceTest" />
+      <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="UserControllerTest.shouldUpdateUserAndReturn200" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="UserServiceTest.add_emptyName_ReturnEmptyOptional" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="astonCourse" />
       <extension name="coverage">
         <pattern>
@@ -322,8 +328,8 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="Step2.Module2" />
-      <option name="MAIN_CLASS_NAME" value="Step2.Module2.UserControllerTest" />
-      <option name="METHOD_NAME" value="shouldUpdateUserAndReturn200" />
+      <option name="MAIN_CLASS_NAME" value="Step2.Module2.UserServiceTest" />
+      <option name="METHOD_NAME" value="add_emptyName_ReturnEmptyOptional" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -388,14 +394,6 @@
       <option name="specificationPath" value="F:\IdeaProjects\astonCourse\DocAPI.yaml" />
       <method v="2" />
     </configuration>
-    <configuration name="Dockerfile" type="docker-deploy" factoryName="dockerfile" temporary="true" server-name="Docker">
-      <deployment type="dockerfile">
-        <settings>
-          <option name="sourceFilePath" value="Dockerfile" />
-        </settings>
-      </deployment>
-      <method v="2" />
-    </configuration>
     <configuration default="true" type="docker-deploy" factoryName="docker-compose.yml" temporary="true">
       <deployment type="docker-compose.yml">
         <settings />
@@ -416,12 +414,25 @@
       </deployment>
       <method v="2" />
     </configuration>
-    <configuration name="docker-compose.yml.kafka: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
+    <configuration name="docker-compose.yml.main-service: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
       <deployment type="docker-compose.yml">
         <settings>
           <option name="services">
             <list>
-              <option value="kafka" />
+              <option value="main-service" />
+            </list>
+          </option>
+          <option name="sourceFilePath" value="docker-compose.yml" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration name="docker-compose.yml.postgres: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
+      <deployment type="docker-compose.yml">
+        <settings>
+          <option name="services">
+            <list>
+              <option value="postgres" />
             </list>
           </option>
           <option name="sourceFilePath" value="docker-compose.yml" />
@@ -431,11 +442,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="OpenAPI/Swagger Code Generator.DocAPI.yaml" />
-        <item itemvalue="Docker.Dockerfile" />
+        <item itemvalue="JUnit.SmtpIT" />
+        <item itemvalue="JUnit.RepositoryIntegrationIT" />
+        <item itemvalue="Docker.docker-compose.yml: Compose Deployment" />
+        <item itemvalue="JUnit.UserServiceTest" />
         <item itemvalue="JUnit.UserControllerTest" />
-        <item itemvalue="JUnit.UserControllerTest.shouldUpdateUserAndReturn200" />
-        <item itemvalue="Docker.docker-compose.yml.kafka: Compose Deployment" />
       </list>
     </recent_temporary>
   </component>

@@ -1,15 +1,18 @@
 package Step2.Module2;
 
 
+import Step2.Module2.HATEOAS_assembler.UserModelAssembler;
 import Step2.Module2.Controller.UserController;
 import Step2.Module2.DTO.UserCreateDto;
 import Step2.Module2.DTO.UserUpdateDto;
 import Step2.Module2.DTO.UserViewDto;
 import Step2.Module2.Models.User;
+import Step2.Module2.Service.EmailProducerService;
 import Step2.Module2.Service.UserService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
+import org.springframework.context.annotation.Import;
 import org.springframework.http.MediaType;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.web.servlet.MockMvc;
@@ -27,6 +30,7 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
 @WebMvcTest(UserController.class)
+@Import(UserModelAssembler.class)
 public class UserControllerTest {
 
     @Autowired
@@ -35,8 +39,14 @@ public class UserControllerTest {
     @Autowired
     private ObjectMapper objectMapper;
 
+    @Autowired
+    private UserModelAssembler assembler;
+
     @MockitoBean
     private UserService userService;
+
+    @MockitoBean
+    private EmailProducerService emailProducerService;
 
     @Test
     void shouldReturnListOfUsers() throws Exception{
@@ -51,9 +61,9 @@ public class UserControllerTest {
         //2. Выполняем GET /api/users, проверяем структуру + JSON
         mockMvc.perform(get("/api/users"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.length()").value(2))
-                .andExpect(jsonPath("$[0].name").value("kirill"))
-                .andExpect(jsonPath("$[1].email").value("anna@mail.ru"));
+                .andExpect(jsonPath("$._embedded.users.length()").value(2))
+                .andExpect(jsonPath("$._embedded.users[0].name").value("kirill"))
+                .andExpect(jsonPath("$._embedded.users[1].email").value("anna@mail.ru"));
     }
 
     @Test
@@ -65,8 +75,8 @@ public class UserControllerTest {
 
         mockMvc.perform(get("/api/users/name/kirill"))
                 .andExpect((status().isOk()))
-                .andExpect(jsonPath("$.length()").value(1))
-                .andExpect(jsonPath("$[0].name").value("kirill"));
+                .andExpect(jsonPath("$._embedded.users.length()").value(1))
+                .andExpect(jsonPath("$._embedded.users[0].name").value("kirill"));
     }
 
     @Test
@@ -77,7 +87,7 @@ public class UserControllerTest {
         saved.setId(1L);
         UserViewDto savedDto = UserViewDto.fromEntity(saved);
 
-        when(userService.addUser(any(UserCreateDto.class))).thenReturn(Optional.of(savedDto));
+        when(userService.addUser(any(UserCreateDto.class))).thenReturn(savedDto);
 
         mockMvc.perform(post("/api/users")
                         .contentType(MediaType.APPLICATION_JSON)
@@ -93,8 +103,8 @@ public class UserControllerTest {
         user.setId(1L);
         UserViewDto responseDto = UserViewDto.fromEntity(user);
 
-        when(userService.findUserById(any(Long.class))).thenReturn(Optional.of(responseDto));
-        when(userService.updateUser(any(UserUpdateDto.class))).thenReturn(Optional.of(responseDto));
+        when(userService.findUserById(any(Long.class))).thenReturn(responseDto);
+        when(userService.updateUser(any(UserUpdateDto.class))).thenReturn(responseDto);
 
         mockMvc.perform(put("/api/users/id/1")
                         .contentType(MediaType.APPLICATION_JSON)
@@ -106,7 +116,7 @@ public class UserControllerTest {
 
     @Test
     void shouldDeleteUserAndReturn204NoContent() throws Exception {
-        doNothing().when(userService).removeUserById(1L);
+        when(userService.removeUserById(1L)).thenReturn(false);
 
         mockMvc.perform(delete("/api/users/id/{id}", 1L))
                 .andExpect(status().isNoContent());
@@ -116,11 +126,10 @@ public class UserControllerTest {
 
     @Test
     void shouldReturn404WhenUserIsNotFound() throws Exception {
-        when(userService.findUserById(999L)).thenThrow(new IllegalArgumentException("User with id=999 not found"));
+        when(userService.findUserById(999L)).thenThrow(new UserController.NotFoundException());
 
         mockMvc.perform(get("/api/users/id/{id}", 999L))
-                .andExpect(status().isNotFound())
-                .andExpect(jsonPath("$.error").value("User with id=999 not found"));
+                .andExpect(status().isNotFound());
     }
 
 }
