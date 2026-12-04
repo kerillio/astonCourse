@@ -7,8 +7,11 @@ document.getElementById('search').addEventListener('input', loadUsers);
 // 1. Загрузка и отрисовка списка пользователей
 async function loadUsers() {
     const searchQuery = document.getElementById('search').value;
-    const response = await fetch(`${API_URL}/search?query=${encodeURIComponent(searchQuery)}`);
-    const users = await response.json();
+    const response = await fetch(`${API_URL}/search?query=${encodeURIComponent(searchQuery)}`, {
+        headers: { 'Accept': 'application/hal+json' }
+    });
+    const data = await response.json();
+    const users = data._embedded?.users ?? [];
 
     const tbody = document.getElementById('users-table');
     tbody.innerHTML = '';
@@ -20,16 +23,34 @@ async function loadUsers() {
             <td></td>
             <td></td>
             <td></td>
-            <td>
-                <button class="btn-edit">Изменить</button>
-                <button class="btn-delete">Удалить</button>
-            </td>
+            <td class="actions-cell"></td>
         `;
 
         // Заполняем колонки безопасным способом через textContent
         tr.children[1].textContent = user.name;
         tr.children[2].textContent = user.email;
         tr.children[3].textContent = user.age ?? '';
+
+        const actionsCell = tr.querySelector('.actions-cell');
+        const links = user._links ?? {};
+
+        // 1. Кнопка "Изменить" появится ТОЛЬКО если сервер прислал ссылку "update"
+        if (links.update) {
+            const editBtn = document.createElement('button');
+            editBtn.textContent = 'Изменить';
+            editBtn.className = 'btn-edit';
+            editBtn.addEventListener('click', () => prepareEdit(user, links.update.href));
+            actionsCell.appendChild(editBtn);
+        }
+
+        // 2. Кнопка "Удалить" появится ТОЛЬКО если сервер прислал ссылку "delete"
+        if (links.delete) {
+            const deleteBtn = document.createElement('button');
+            deleteBtn.textContent = 'Удалить';
+            deleteBtn.className = 'btn-delete';
+            deleteBtn.addEventListener('click', () => deleteUser(user.id, links.delete.href));
+            actionsCell.appendChild(deleteBtn);
+        }
 
         tr.querySelector('.btn-edit').addEventListener('click', () => prepareEdit(user));
         tr.querySelector('.btn-delete').addEventListener('click', () => deleteUser(user.id));
@@ -117,3 +138,4 @@ function showToast(text, color) {
 }
 
 loadUsers();
+

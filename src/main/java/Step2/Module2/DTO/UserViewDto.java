@@ -1,7 +1,9 @@
 package Step2.Module2.DTO;
 
 import Step2.Module2.Models.User;
+import org.springframework.hateoas.server.core.Relation;
 
+@Relation(collectionRelation = "users", itemRelation = "user")
 public record UserViewDto(
         Long id,
         String name,
