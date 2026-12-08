@@ -5,7 +5,6 @@ import Step2.Module2.DTO.UserCreateDto;
 import Step2.Module2.DTO.UserUpdateDto;
 import Step2.Module2.DTO.UserViewDto;
 import Step2.Module2.HATEOAS_assembler.UserModelAssembler;
-import Step2.Module2.Service.EmailProducerService;
 import Step2.Module2.Service.UserService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
@@ -32,13 +31,11 @@ import static org.springframework.hateoas.server.mvc.WebMvcLinkBuilder.*;
         name = "Users API",
         description = "API для класса User")
 public class UserController {
-    private final EmailProducerService emailProducerService;
     private final UserService userService;
     private final UserModelAssembler assembler;
     private static final Logger log = LoggerFactory.getLogger(UserController.class);
 
-    public UserController(UserService userService, EmailProducerService emailProducerService, UserModelAssembler assembler) {
-        this.emailProducerService = emailProducerService;
+    public UserController(UserService userService, UserModelAssembler assembler) {
         this.userService = userService;
         this.assembler = assembler;
         
@@ -225,11 +222,6 @@ public class UserController {
         UserViewDto createdUserDto = userService.addUser(userDto);
         EntityModel<UserViewDto> model = assembler.toModel(createdUserDto);
 
-        emailProducerService.sendEmailNotification(
-                createdUserDto.email(),
-                "Ваш аккаунт успешно создан",
-                createdUserDto.name() + ", ваш аккаунт был успешно создан"
-        );
         return ResponseEntity
                 .created(model.getRequiredLink(IanaLinkRelations.SELF).toUri())
                 .body(model);
@@ -287,13 +279,6 @@ public class UserController {
     @ResponseStatus(HttpStatus.NO_CONTENT)
     public ResponseEntity<Void> deleteUser(@PathVariable Long id) {
         UserViewDto dto = userService.findUserById(id);
-        if (userService.removeUserById(id)) {
-            emailProducerService.sendEmailNotification(
-                    dto.email(),
-                    "Удаление аккаунта",
-                    dto.name() + ", Ваш аккаунт был удален."
-            );
-        }
         return ResponseEntity.noContent().build();
     }
 

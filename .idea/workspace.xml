@@ -5,19 +5,99 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="fix root path">
-      <change afterPath="$PROJECT_DIR$/.idea/remote-targets.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/HATEOAS_assembler/UserModelAssembler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Models/OutboxEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Outbox/OutboxPoller.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Repository/OutboxRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/RestClientConfig/RestClientConfig.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/db-forest-config.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/Module1/ImmutableClass.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/Module1/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module2/Book.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module2/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module2/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module2/data.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module3/Adapter_example.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module3/Builder_example.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module3/Chain_of_responsibility.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module3/Decorator_example.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module3/Proxy_example.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module3/Strategy.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module4/Deadlock_ex.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module4/Livelock_ex.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module4/While_true.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/Module1/ImmutableClass.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/Module1/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module2/Book.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module2/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module2/Student.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module2/data.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/AdapterTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Adapter_example$Vkvideo.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Adapter_example$Youtube.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Adapter_example$YoutubeAdapter.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Adapter_example.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/BuilderTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$Build.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$Builder.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$DoubleRoof.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$FlatRoof.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$House.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$OneBuilderImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$Roof.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$SingleRoof.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$ThreeBuilderImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$TwoBuilderImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/ChainTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Chain_of_responsibility$JuniorSupport.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Chain_of_responsibility$MiddleSupport.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Chain_of_responsibility$Support.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Chain_of_responsibility.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/DecoratorTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Decorator_example$BlueCarDecorator.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Decorator_example$Car.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Decorator_example$CarDecorator.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Decorator_example$SportCar.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Decorator_example$UsualCar.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Decorator_example.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/ProxyTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Proxy_example$Image.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Proxy_example$ProxyImage.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Proxy_example$RealImage.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Proxy_example.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Strategy$Context.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Strategy$Messenger.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Strategy$Telegram.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Strategy$WhatsApp.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Strategy.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/StrategyTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/Deadlock_ex$Thread1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/Deadlock_ex$Thread2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/Deadlock_ex.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/Livelock_ex.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/While_true$Thread1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/While_true$Thread2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/While_true.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module1/CustomHashMap.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Config/AppConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Config/AppConfiguration.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/DTO/UserViewDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/DTO/UserViewDto.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Readers/UserReader.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/UserService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/static/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/app.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserControllerTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserServiceTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,16 +108,16 @@
   <component name="DatabaseLocalColorSettings">
     <colors>
       <entry key="0029cb52-3d1d-4d3b-b3bf-4b21234b7cf1" value="" />
-      <entry key="26e0b106-07c0-4648-8de0-926633142600" value="" />
     </colors>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Interface" />
         <option value="Python Script" />
         <option value="Record" />
         <option value="Yaml OpenAPI version 3.1" />
+        <option value="Interface" />
+        <option value="Docker Compose" />
         <option value="Class" />
       </list>
     </option>
@@ -78,61 +158,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000336274758195" />
-      <entry key="MS500" value="1.1307300850090756" />
-      <entry key="S2" value="2.012919429657848" />
-      <entry key="S5" value="3.3440812477791257" />
-      <entry key="S10" value="4.35700215943398" />
-      <entry key="S30" value="5.467848206282921" />
-      <entry key="S60" value="5.996384339967853" />
-      <entry key="M2" value="6.533703264634902" />
-      <entry key="M5" value="11.523998259331664" />
-      <entry key="M10" value="25.457579906454228" />
-      <entry key="M15" value="38.409845867042286" />
-      <entry key="M30" value="66.12325401572707" />
-      <entry key="H1" value="100.42682760805894" />
-      <entry key="H2" value="161.89623097237143" />
-      <entry key="H4" value="288.08673396845876" />
-      <entry key="D1" value="1129.776324421946" />
-      <entry key="W1" value="2405.858833062036" />
+      <entry key="MS100" value="1.0014695360735193" />
+      <entry key="MS500" value="1.556702801502416" />
+      <entry key="S2" value="5.249398591225226" />
+      <entry key="S5" value="9.59300289511373" />
+      <entry key="S10" value="12.253673451773686" />
+      <entry key="S30" value="14.603605757871605" />
+      <entry key="S60" value="15.281337909695656" />
+      <entry key="M2" value="15.635387536227704" />
+      <entry key="M5" value="15.852865878161614" />
+      <entry key="M10" value="15.928277156035767" />
+      <entry key="M15" value="16.01833840478938" />
+      <entry key="M30" value="19.192747123708305" />
+      <entry key="H1" value="44.485381717455375" />
+      <entry key="H2" value="121.72093299140805" />
+      <entry key="H4" value="275.895268651166" />
+      <entry key="D1" value="1244.0885735784982" />
+      <entry key="W1" value="2684.6080561349368" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="7.75885873103638E-257" />
-      <entry key="MS500" value="7.114572248440896E-52" />
-      <entry key="S2" value="2.6069386184066484E-13" />
-      <entry key="S5" value="1.5067659830681169E-5" />
-      <entry key="S10" value="0.006340951062141426" />
-      <entry key="S30" value="0.378454445149892" />
-      <entry key="S60" value="1.0630492638432816" />
-      <entry key="M2" value="1.8064171341186728" />
-      <entry key="M5" value="3.4673598378804615" />
-      <entry key="M10" value="9.814998566791555" />
-      <entry key="M15" value="19.135929844522085" />
-      <entry key="M30" value="47.770021435112795" />
-      <entry key="H1" value="92.34402904140329" />
-      <entry key="H2" value="162.05911312467532" />
-      <entry key="H4" value="269.7475595665861" />
-      <entry key="D1" value="897.002240206434" />
-      <entry key="W1" value="1738.8712179105878" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="6.815372718617852E-226" />
+      <entry key="S30" value="2.1453812512380713E-75" />
+      <entry key="S60" value="9.359478519995154E-38" />
+      <entry key="M2" value="6.835309130645644E-19" />
+      <entry key="M5" value="1.8598281970823218E-7" />
+      <entry key="M10" value="0.001400249850955566" />
+      <entry key="M15" value="0.03205134630177978" />
+      <entry key="M30" value="1.3239966335102358" />
+      <entry key="H1" value="13.958838499769662" />
+      <entry key="H2" value="62.12730052229824" />
+      <entry key="H4" value="173.92970721528977" />
+      <entry key="D1" value="896.6773366361454" />
+      <entry key="W1" value="1865.468984062821" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.4312501309313687E-4" />
-      <entry key="MS500" value="0.2268838085600165" />
-      <entry key="S2" value="1.272504712650002" />
-      <entry key="S5" value="2.8296329298009435" />
-      <entry key="S10" value="4.0384296083017945" />
-      <entry key="S30" value="5.700588866614602" />
-      <entry key="S60" value="6.966856636863766" />
-      <entry key="M2" value="8.283590012222254" />
-      <entry key="M5" value="14.95729285975751" />
-      <entry key="M10" value="35.23444881628227" />
-      <entry key="M15" value="57.50143019409188" />
-      <entry key="M30" value="113.84477344549529" />
-      <entry key="H1" value="192.72766183113703" />
-      <entry key="H2" value="323.9169867463626" />
-      <entry key="H4" value="557.7997973573301" />
-      <entry key="D1" value="2026.7569125738617" />
-      <entry key="W1" value="4144.72353694092" />
+      <entry key="MS100" value="0.9808144728767733" />
+      <entry key="MS500" value="1.545584382040514" />
+      <entry key="S2" value="5.234961128312502" />
+      <entry key="S5" value="9.581800497483602" />
+      <entry key="S10" value="12.24646104374003" />
+      <entry key="S30" value="14.600736393751593" />
+      <entry key="S60" value="15.279836846281771" />
+      <entry key="M2" value="15.634619724266" />
+      <entry key="M5" value="15.85255469995433" />
+      <entry key="M10" value="15.929516014813617" />
+      <entry key="M15" value="16.05020983552753" />
+      <entry key="M30" value="20.515145954834743" />
+      <entry key="H1" value="58.43609241671508" />
+      <entry key="H2" value="183.8305873391917" />
+      <entry key="H4" value="449.8004865751241" />
+      <entry key="D1" value="2140.7439605286927" />
+      <entry key="W1" value="4550.070052603455" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -157,6 +237,7 @@
     "Docker.docker-compose.yml.main-service: Compose Deployment.executor": "Run",
     "Docker.docker-compose.yml.postgres: Compose Deployment.executor": "Run",
     "Docker.docker-compose.yml: Compose Deployment.executor": "Run",
+    "HTTP Request.generated-requests | #2.executor": "Run",
     "JUnit.RepositoryIntegrationIT.executor": "Run",
     "JUnit.RepositoryIntegrationTest.createAndDeleteUser.executor": "Run",
     "JUnit.RepositoryIntegrationTest.createAndFindManyByAge.executor": "Run",
@@ -223,7 +304,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Spring Boot.Main.executor": "Run",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "microservice-pattern-implementation",
     "git.auto.fetch.suggestion.counter": "2",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
@@ -250,7 +331,20 @@
       <recent name="F:\IdeaProjects\astonCourse\src\main\resources\META-INF" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.SmtpIT">
+  <component name="RunDashboard">
+    <option name="configurationStatuses">
+      <map>
+        <entry key="HttpClient.HttpRequestRunConfigurationType">
+          <value>
+            <map>
+              <entry key="generated-requests | #2" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.Main">
     <configuration name="email-service" type="Application" factoryName="Application">
       <module name="astonCourse" />
       <target name="&lt;none&gt;:&lt;none&gt;" />
@@ -258,6 +352,9 @@
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
+    </configuration>
+    <configuration name="generated-requests | #2" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/generated-requests.http" executionIdentifier="#2" index="2" runType="Run single request">
+      <method v="2" />
     </configuration>
     <configuration name="RepositoryIntegrationIT" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="astonCourse" />
@@ -442,19 +539,19 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="HTTP Request.generated-requests | #2" />
+        <item itemvalue="Docker.docker-compose.yml.postgres: Compose Deployment" />
         <item itemvalue="JUnit.SmtpIT" />
         <item itemvalue="JUnit.RepositoryIntegrationIT" />
         <item itemvalue="Docker.docker-compose.yml: Compose Deployment" />
-        <item itemvalue="JUnit.UserServiceTest" />
-        <item itemvalue="JUnit.UserControllerTest" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
@@ -470,6 +567,9 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName=".env" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
