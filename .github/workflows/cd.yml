@@ -9,7 +9,7 @@ on:
 jobs:
   deploy:
     name: Deploy to Server
-    # Запускаем только если CI завершился успешно и это был push в main
+    # Запускаем только если CI завершился успешно и это был push в master (или main)
     if: >-
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'push' &&
@@ -24,8 +24,25 @@ jobs:
           key: ${{ secrets.SERVER_SSH_KEY }}
           script: |
             set -e
-            cd ~/project-deploy/astonCourse
+            
+            # 1. Переходим в директорию с исходниками и обновляем код
+            # ВАЖНО: Укажите ваш реальный путь (например, /opt/app или ~/project-deploy)
+            cd /opt/app
             git pull origin master
-            cd ~/project-deploy
-            docker compose up -d --build main-service
+            
+            # 2. Обновляем переменные окружения (если нужно) и собираем новые образы
+            # Используем ваш docker-compose.prod.yml и .env файл
+            docker compose -f docker-compose.prod.yml --env-file .env build
+            
+            # 3. Rolling restart (обновляем сервисы по очереди, чтобы не было простоя)
+            # Сначала перезапускаем бизнес-сервисы (без зависимостей, так как БД и Kafka не менялись)
+            docker compose -f docker-compose.prod.yml --env-file .env up -d --no-deps user-service
+            sleep 15
+            docker compose -f docker-compose.prod.yml --env-file .env up -d --no-deps email-service
+            sleep 15
+            
+            # В конце перезапускаем Gateway, чтобы он подхватил новые инстансы
+            docker compose -f docker-compose.prod.yml --env-file .env up -d --no-deps api-gateway
+            
+            # 4. Очищаем старые (висячие) образы, чтобы не забивать диск VPS
             docker image prune -f
