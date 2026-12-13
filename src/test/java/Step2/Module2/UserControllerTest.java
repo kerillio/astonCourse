@@ -34,10 +34,6 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 @WebMvcTest(UserController.class)
 @Import(UserModelAssembler.class)
 @ActiveProfiles("test")
-@TestPropertySource(properties = {
-        "spring.cloud.config.enabled=false",
-        "spring.config.import="
-})
 public class UserControllerTest {
 
     @Autowired
