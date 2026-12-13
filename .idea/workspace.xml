@@ -5,20 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="fix test">
-      <change afterPath="$PROJECT_DIR$/src/main/resources/application-prod.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/archived/app.2026-11-12.0.log" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/DTO/EmailMessageDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/DTO/EmailMessageDto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/EmailProducerService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/EmailProducerService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/UserService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/Step2/Module2/RepositoryIntegrationIT.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/RepositoryIntegrationIT.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/Step2/Module2/SmtpIT.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/SmtpIT.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserControllerTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserServiceTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
