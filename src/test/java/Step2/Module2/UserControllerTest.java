@@ -32,6 +32,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 @WebMvcTest(UserController.class)
 @Import(UserModelAssembler.class)
+@ActiveProfiles("test")
 public class UserControllerTest {
 
     @Autowired
