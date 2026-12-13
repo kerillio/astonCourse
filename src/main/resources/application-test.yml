@@ -1,0 +1,15 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: create
+  cloud:
+    config:
+      enabled: false # Отключаем Config Client
+  config:
+    import: ""       # Перебиваем обязательный импорт конфига из main/resources
+
+eureka:
+  client:
+    enabled: false   # Отключаем Eureka Client
+    register-with-eureka: false
+    fetch-registry: false

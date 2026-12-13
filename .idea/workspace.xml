@@ -4,11 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="1. Чистка кода&#10;2. Имплементация эврики&#10;3. Сделано по паттернам&#10;4. настроен паттерн transactional outbox">
-      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+    <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="small fix">
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application-test.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/archived/app.2026-11-12.0.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application-test.properties" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,23 +70,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.4095927505690957" />
-      <entry key="MS500" value="3.2842414543160476" />
-      <entry key="S2" value="9.039060714133061" />
-      <entry key="S5" value="13.62538644351296" />
-      <entry key="S10" value="17.175211916969715" />
-      <entry key="S30" value="27.591793548892937" />
-      <entry key="S60" value="36.479011355219974" />
-      <entry key="M2" value="43.97567200431107" />
-      <entry key="M5" value="50.22629199151469" />
-      <entry key="M10" value="53.68359725515031" />
-      <entry key="M15" value="57.42307044339843" />
-      <entry key="M30" value="71.96212297418856" />
-      <entry key="H1" value="102.19524949525261" />
-      <entry key="H2" value="172.26713020291646" />
-      <entry key="H4" value="321.16541141248484" />
-      <entry key="D1" value="1311.3982108353634" />
-      <entry key="W1" value="2795.2920883994952" />
+      <entry key="MS100" value="1.2183373334444012" />
+      <entry key="MS500" value="2.6386581297997154" />
+      <entry key="S2" value="6.196242090089489" />
+      <entry key="S5" value="12.220052099039302" />
+      <entry key="S10" value="19.50218324556677" />
+      <entry key="S30" value="35.05966349695305" />
+      <entry key="S60" value="46.440141177928496" />
+      <entry key="M2" value="55.923809858539364" />
+      <entry key="M5" value="63.82811730335169" />
+      <entry key="M10" value="67.93706286633646" />
+      <entry key="M15" value="71.89315832129775" />
+      <entry key="M30" value="86.63582419512306" />
+      <entry key="H1" value="116.9686483045566" />
+      <entry key="H2" value="187.0803945989873" />
+      <entry key="H4" value="335.99403863095506" />
+      <entry key="D1" value="1326.283189778071" />
+      <entry key="W1" value="2810.2571480801007" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -93,37 +94,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="1.9670622287344356E-137" />
-      <entry key="S60" value="8.962072668573781E-69" />
-      <entry key="M2" value="2.115127564897547E-34" />
-      <entry key="M5" value="1.1633333799506475E-13" />
-      <entry key="M10" value="1.1074425758296753E-6" />
-      <entry key="M15" value="2.7410906433682897E-4" />
-      <entry key="M30" value="0.122440597750648" />
-      <entry key="H1" value="4.244910742172989" />
-      <entry key="H2" value="34.260375900441595" />
-      <entry key="H4" value="129.1601634467681" />
-      <entry key="D1" value="853.2873943960466" />
-      <entry key="W1" value="1852.2976106588626" />
+      <entry key="S30" value="1.529728827966157E-137" />
+      <entry key="S60" value="7.903266687517273E-69" />
+      <entry key="M2" value="1.98625797110081E-34" />
+      <entry key="M5" value="1.134445991326237E-13" />
+      <entry key="M10" value="1.0936063760221601E-6" />
+      <entry key="M15" value="2.718211688140654E-4" />
+      <entry key="M30" value="0.12192854192239708" />
+      <entry key="H1" value="4.236025173730182" />
+      <entry key="H2" value="34.224499717516196" />
+      <entry key="H4" value="129.09251988999443" />
+      <entry key="D1" value="853.2128977503125" />
+      <entry key="W1" value="1852.2745075531232" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2900061346476783" />
-      <entry key="MS500" value="3.251425369444432" />
-      <entry key="S2" value="9.024481236483965" />
-      <entry key="S5" value="13.617409364489568" />
-      <entry key="S10" value="17.17031478323773" />
-      <entry key="S30" value="27.588987050906287" />
-      <entry key="S60" value="36.47699227267421" />
-      <entry key="M2" value="43.97438259359049" />
-      <entry key="M5" value="50.22567481047278" />
-      <entry key="M10" value="53.68303718060828" />
-      <entry key="M15" value="57.42244017113229" />
-      <entry key="M30" value="72.08281230157304" />
-      <entry key="H1" value="106.43606443657885" />
-      <entry key="H2" value="206.51660821231252" />
-      <entry key="H4" value="450.30668852675836" />
-      <entry key="D1" value="2164.6645815715824" />
-      <entry key="W1" value="4647.582740836981" />
+      <entry key="MS100" value="1.1854720699016947" />
+      <entry key="MS500" value="2.6244008007426674" />
+      <entry key="S2" value="6.167681356742449" />
+      <entry key="S5" value="12.189227177525746" />
+      <entry key="S10" value="19.479303181773073" />
+      <entry key="S30" value="35.04875630271636" />
+      <entry key="S60" value="46.43372280975005" />
+      <entry key="M2" value="55.92020759749505" />
+      <entry key="M5" value="63.826540998805655" />
+      <entry key="M10" value="67.93601954259957" />
+      <entry key="M15" value="71.89220580390456" />
+      <entry key="M30" value="86.75584469960766" />
+      <entry key="H1" value="121.20050412070333" />
+      <entry key="H2" value="221.29396675104226" />
+      <entry key="H4" value="465.0676615311363" />
+      <entry key="D1" value="2179.47506227856" />
+      <entry key="W1" value="4662.524697009265" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -481,7 +482,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="file refactor 2" />
     <MESSAGE value="rebuild with DAO pattern" />
     <MESSAGE value="created integration test" />
     <MESSAGE value="created unit test" />
@@ -506,7 +506,8 @@
     <MESSAGE value="исправил обновление пользователя, а так же поиск" />
     <MESSAGE value="fix controller test" />
     <MESSAGE value="1. Чистка кода&#10;2. Имплементация эврики&#10;3. Сделано по паттернам&#10;4. настроен паттерн transactional outbox" />
-    <option name="LAST_COMMIT_MESSAGE" value="1. Чистка кода&#10;2. Имплементация эврики&#10;3. Сделано по паттернам&#10;4. настроен паттерн transactional outbox" />
+    <MESSAGE value="small fix" />
+    <option name="LAST_COMMIT_MESSAGE" value="small fix" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
