@@ -12,6 +12,7 @@ import Step2.Module2.Service.EmailProducerService;
 import Step2.Module2.Service.UserService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.autoconfigure.ImportAutoConfiguration;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
 import org.springframework.context.annotation.Import;
@@ -31,12 +32,20 @@ import static org.mockito.Mockito.when;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
-@WebMvcTest(UserController.class)
+@WebMvcTest(controllers = UserController.class,
+        properties = "spring.config.import=")
 @Import(UserModelAssembler.class)
 @ActiveProfiles("test")
 @TestPropertySource(properties = {
+        // 1. Насильно очищаем импорт конфигов
+        "spring.config.import=",
+        // 2. Отключаем сам клиент
         "spring.cloud.config.enabled=false",
-        "spring.config.import="
+        // 3. Говорим Spring Boot не искать Config Server
+        "spring.cloud.config.import-check.enabled=false"
+})
+@ImportAutoConfiguration(exclude = {
+        org.springframework.cloud.config.client.ConfigClientAutoConfiguration.class
 })
 public class UserControllerTest {
 
