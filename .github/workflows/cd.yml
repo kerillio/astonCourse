@@ -27,8 +27,9 @@ jobs:
             
             # 1. Переходим в директорию с исходниками и обновляем код
             # ВАЖНО: Укажите ваш реальный путь (например, /opt/app или ~/project-deploy)
-            cd /opt/app
+            cd /opt/app/astonCourse
             git pull origin master
+            cd ..
             
             # 2. Обновляем переменные окружения (если нужно) и собираем новые образы
             # Используем ваш docker-compose.prod.yml и .env файл
