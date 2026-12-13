@@ -4,99 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="fix root path">
-      <change afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Models/OutboxEvent.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Outbox/OutboxPoller.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Repository/OutboxRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/RestClientConfig/RestClientConfig.java" afterDir="false" />
+    <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="1. Чистка кода&#10;2. Имплементация эврики&#10;3. Сделано по паттернам&#10;4. настроен паттерн transactional outbox">
       <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/db-forest-config.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/Module1/ImmutableClass.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/Module1/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module2/Book.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module2/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module2/Student.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module2/data.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module3/Adapter_example.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module3/Builder_example.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module3/Chain_of_responsibility.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module3/Decorator_example.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module3/Proxy_example.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module3/Strategy.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module4/Deadlock_ex.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module4/Livelock_ex.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/module4/While_true.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/Module1/ImmutableClass.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/Module1/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module2/Book.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module2/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module2/Student.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module2/data.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/AdapterTest.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Adapter_example$Vkvideo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Adapter_example$Youtube.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Adapter_example$YoutubeAdapter.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Adapter_example.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/BuilderTest.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$Build.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$Builder.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$DoubleRoof.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$FlatRoof.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$House.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$OneBuilderImpl.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$Roof.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$SingleRoof.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$ThreeBuilderImpl.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example$TwoBuilderImpl.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Builder_example.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/ChainTest.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Chain_of_responsibility$JuniorSupport.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Chain_of_responsibility$MiddleSupport.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Chain_of_responsibility$Support.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Chain_of_responsibility.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/DecoratorTest.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Decorator_example$BlueCarDecorator.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Decorator_example$Car.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Decorator_example$CarDecorator.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Decorator_example$SportCar.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Decorator_example$UsualCar.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Decorator_example.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/ProxyTest.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Proxy_example$Image.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Proxy_example$ProxyImage.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Proxy_example$RealImage.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Proxy_example.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Strategy$Context.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Strategy$Messenger.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Strategy$Telegram.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Strategy$WhatsApp.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/Strategy.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module3/StrategyTest.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/Deadlock_ex$Thread1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/Deadlock_ex$Thread2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/Deadlock_ex.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/Livelock_ex.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/While_true$Thread1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/While_true$Thread2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step1/out/production/Step1/Step1/module4/While_true.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module1/CustomHashMap.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Config/AppConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Config/AppConfiguration.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Readers/UserReader.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/UserService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -125,7 +36,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="springdoc-implementaion" />
+        <entry key="$PROJECT_DIR$" value="microservice-pattern-implementation" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -158,61 +69,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0014695360735193" />
-      <entry key="MS500" value="1.556702801502416" />
-      <entry key="S2" value="5.249398591225226" />
-      <entry key="S5" value="9.59300289511373" />
-      <entry key="S10" value="12.253673451773686" />
-      <entry key="S30" value="14.603605757871605" />
-      <entry key="S60" value="15.281337909695656" />
-      <entry key="M2" value="15.635387536227704" />
-      <entry key="M5" value="15.852865878161614" />
-      <entry key="M10" value="15.928277156035767" />
-      <entry key="M15" value="16.01833840478938" />
-      <entry key="M30" value="19.192747123708305" />
-      <entry key="H1" value="44.485381717455375" />
-      <entry key="H2" value="121.72093299140805" />
-      <entry key="H4" value="275.895268651166" />
-      <entry key="D1" value="1244.0885735784982" />
-      <entry key="W1" value="2684.6080561349368" />
+      <entry key="MS100" value="1.4095927505690957" />
+      <entry key="MS500" value="3.2842414543160476" />
+      <entry key="S2" value="9.039060714133061" />
+      <entry key="S5" value="13.62538644351296" />
+      <entry key="S10" value="17.175211916969715" />
+      <entry key="S30" value="27.591793548892937" />
+      <entry key="S60" value="36.479011355219974" />
+      <entry key="M2" value="43.97567200431107" />
+      <entry key="M5" value="50.22629199151469" />
+      <entry key="M10" value="53.68359725515031" />
+      <entry key="M15" value="57.42307044339843" />
+      <entry key="M30" value="71.96212297418856" />
+      <entry key="H1" value="102.19524949525261" />
+      <entry key="H2" value="172.26713020291646" />
+      <entry key="H4" value="321.16541141248484" />
+      <entry key="D1" value="1311.3982108353634" />
+      <entry key="W1" value="2795.2920883994952" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
-      <entry key="S10" value="6.815372718617852E-226" />
-      <entry key="S30" value="2.1453812512380713E-75" />
-      <entry key="S60" value="9.359478519995154E-38" />
-      <entry key="M2" value="6.835309130645644E-19" />
-      <entry key="M5" value="1.8598281970823218E-7" />
-      <entry key="M10" value="0.001400249850955566" />
-      <entry key="M15" value="0.03205134630177978" />
-      <entry key="M30" value="1.3239966335102358" />
-      <entry key="H1" value="13.958838499769662" />
-      <entry key="H2" value="62.12730052229824" />
-      <entry key="H4" value="173.92970721528977" />
-      <entry key="D1" value="896.6773366361454" />
-      <entry key="W1" value="1865.468984062821" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="1.9670622287344356E-137" />
+      <entry key="S60" value="8.962072668573781E-69" />
+      <entry key="M2" value="2.115127564897547E-34" />
+      <entry key="M5" value="1.1633333799506475E-13" />
+      <entry key="M10" value="1.1074425758296753E-6" />
+      <entry key="M15" value="2.7410906433682897E-4" />
+      <entry key="M30" value="0.122440597750648" />
+      <entry key="H1" value="4.244910742172989" />
+      <entry key="H2" value="34.260375900441595" />
+      <entry key="H4" value="129.1601634467681" />
+      <entry key="D1" value="853.2873943960466" />
+      <entry key="W1" value="1852.2976106588626" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9808144728767733" />
-      <entry key="MS500" value="1.545584382040514" />
-      <entry key="S2" value="5.234961128312502" />
-      <entry key="S5" value="9.581800497483602" />
-      <entry key="S10" value="12.24646104374003" />
-      <entry key="S30" value="14.600736393751593" />
-      <entry key="S60" value="15.279836846281771" />
-      <entry key="M2" value="15.634619724266" />
-      <entry key="M5" value="15.85255469995433" />
-      <entry key="M10" value="15.929516014813617" />
-      <entry key="M15" value="16.05020983552753" />
-      <entry key="M30" value="20.515145954834743" />
-      <entry key="H1" value="58.43609241671508" />
-      <entry key="H2" value="183.8305873391917" />
-      <entry key="H4" value="449.8004865751241" />
-      <entry key="D1" value="2140.7439605286927" />
-      <entry key="W1" value="4550.070052603455" />
+      <entry key="MS100" value="1.2900061346476783" />
+      <entry key="MS500" value="3.251425369444432" />
+      <entry key="S2" value="9.024481236483965" />
+      <entry key="S5" value="13.617409364489568" />
+      <entry key="S10" value="17.17031478323773" />
+      <entry key="S30" value="27.588987050906287" />
+      <entry key="S60" value="36.47699227267421" />
+      <entry key="M2" value="43.97438259359049" />
+      <entry key="M5" value="50.22567481047278" />
+      <entry key="M10" value="53.68303718060828" />
+      <entry key="M15" value="57.42244017113229" />
+      <entry key="M30" value="72.08281230157304" />
+      <entry key="H1" value="106.43606443657885" />
+      <entry key="H2" value="206.51660821231252" />
+      <entry key="H4" value="450.30668852675836" />
+      <entry key="D1" value="2164.6645815715824" />
+      <entry key="W1" value="4647.582740836981" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -229,120 +140,107 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main.executor": "Run",
-    "Docker.Dockerfile.executor": "Run",
-    "Docker.docker-compose.yml.kafka: Compose Deployment.executor": "Run",
-    "Docker.docker-compose.yml.main-service: Compose Deployment.executor": "Run",
-    "Docker.docker-compose.yml.postgres: Compose Deployment.executor": "Run",
-    "Docker.docker-compose.yml: Compose Deployment.executor": "Run",
-    "HTTP Request.generated-requests | #2.executor": "Run",
-    "JUnit.RepositoryIntegrationIT.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.createAndDeleteUser.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.createAndFindManyByAge.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.createAndFindManyByName.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.createAndUpdateEmail.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.invalidIdException.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.invalidNameException.executor": "Run",
-    "JUnit.RepositryIntegrationTest.createAndFindUser.executor": "Debug",
-    "JUnit.RepositryIntegrationTest.createAndUpdateEmail.executor": "Run",
-    "JUnit.RepositryIntegrationTest.createAndUpdateName.executor": "Run",
-    "JUnit.RepositryIntegrationTest.executor": "Run",
-    "JUnit.SmtpIT.executor": "Run",
-    "JUnit.SmtpIntegrationTest.executor": "Run",
-    "JUnit.UserControllerTest.executor": "Run",
-    "JUnit.UserControllerTest.shouldDeleteUserAndReturn204NoContent.executor": "Run",
-    "JUnit.UserControllerTest.shouldReturn404WhenUserIsNotFound.executor": "Run",
-    "JUnit.UserControllerTest.shouldSearchUserByName.executor": "Run",
-    "JUnit.UserControllerTest.shouldUpdateUserAndReturn200.executor": "Run",
-    "JUnit.UserDaoImplTest.executor": "Run",
-    "JUnit.UserDaoImplTest.saveAndFindUser.executor": "Run",
-    "JUnit.UserServiceTest.add_emptyName_ReturnEmptyOptional.executor": "Run",
-    "JUnit.UserServiceTest.create_ShouldCreateAndReturnDto.executor": "Run",
-    "JUnit.UserServiceTest.emptyNameReturnEmptyOptional.executor": "Run",
-    "JUnit.UserServiceTest.executor": "Run",
-    "JUnit.UserServiceTest.find_IncorrectEmailException.executor": "Run",
-    "JUnit.UserServiceTest.find_InvalidEageException.executor": "Run",
-    "JUnit.UserServiceTest.find_InvalidEmailException.executor": "Run",
-    "JUnit.UserServiceTest.find_InvalidNameException.executor": "Run",
-    "JUnit.UserServiceTest.find_findAll.executor": "Run",
-    "JUnit.UserServiceTest.find_findByAge.executor": "Run",
-    "JUnit.UserServiceTest.find_findByEmail.executor": "Run",
-    "JUnit.UserServiceTest.find_findById.executor": "Run",
-    "JUnit.UserServiceTest.find_findByName.executor": "Run",
-    "JUnit.UserServiceTest.incorrectAge_ReturnEmptyOptional.executor": "Run",
-    "JUnit.UserServiceTest.remove_InvalidIdException.executor": "Run",
-    "JUnit.UserServiceTest.remove_NullPointerException.executor": "Run",
-    "JUnit.UserServiceTest.update_EmptyEmailException.executor": "Run",
-    "JUnit.UserServiceTest.update_EmptyNameException.executor": "Run",
-    "JUnit.UserServiceTest.update_InvalidAgeException.executor": "Run",
-    "JUnit.UserServiceTest.update_InvalidEmailException.executor": "Run",
-    "JUnit.UserServiceTest.update_UpdateEmailReturnNewDto.executor": "Run",
-    "JUnit.UserServiceTest.update_UpdateNameReturnNewDto.executor": "Run",
-    "Json OpenAPI version 3": "Yaml OpenAPI version 3.1",
-    "Maven.Main.executor": "Run",
-    "Maven.UserDaoImplTest.executor": "Run",
-    "Maven.UserDaoImplTest.saveAndUpdateUser.executor": "Run",
-    "Maven.UserServiceTest.executor": "Run",
-    "Maven.astonCourse [clean].executor": "Run",
-    "Maven.astonCourse [compile].executor": "Run",
-    "Maven.astonCourse [deploy].executor": "Run",
-    "Maven.astonCourse [process-test-classes].executor": "Run",
-    "Maven.astonCourse [test].executor": "Run",
-    "Maven.astonCourse [validate].executor": "Run",
-    "Maven.astonCourse [verify].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.Main.executor": "Run",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "microservice-pattern-implementation",
-    "git.auto.fetch.suggestion.counter": "2",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_directory_selection": "F:/IdeaProjects/astonCourse/src/main/java",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "reference.settings.project.maven.archetype.catalogs"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.Dockerfile.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.docker-compose.yml.kafka: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.docker-compose.yml.main-service: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.docker-compose.yml.postgres: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.docker-compose.yml: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.generated-requests | #2.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationIT.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.createAndDeleteUser.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.createAndFindManyByAge.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.createAndFindManyByName.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.createAndUpdateEmail.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.invalidIdException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.invalidNameException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositryIntegrationTest.createAndFindUser.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.RepositryIntegrationTest.createAndUpdateEmail.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositryIntegrationTest.createAndUpdateName.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositryIntegrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.SmtpIT.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.SmtpIntegrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerTest.shouldDeleteUserAndReturn204NoContent.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerTest.shouldReturn404WhenUserIsNotFound.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerTest.shouldSearchUserByName.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerTest.shouldUpdateUserAndReturn200.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserDaoImplTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserDaoImplTest.saveAndFindUser.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.add_emptyName_ReturnEmptyOptional.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.create_ShouldCreateAndReturnDto.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.emptyNameReturnEmptyOptional.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_IncorrectEmailException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_InvalidEageException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_InvalidEmailException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_InvalidNameException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_findAll.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_findByAge.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_findByEmail.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_findById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_findByName.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.incorrectAge_ReturnEmptyOptional.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.remove_InvalidIdException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.remove_NullPointerException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.update_EmptyEmailException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.update_EmptyNameException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.update_InvalidAgeException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.update_InvalidEmailException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.update_UpdateEmailReturnNewDto.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.update_UpdateNameReturnNewDto.executor&quot;: &quot;Run&quot;,
+    &quot;Json OpenAPI version 3&quot;: &quot;Yaml OpenAPI version 3.1&quot;,
+    &quot;Maven.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.UserDaoImplTest.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.UserDaoImplTest.saveAndUpdateUser.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.UserServiceTest.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [deploy].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [process-test-classes].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [test].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [validate].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [verify].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.Main.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;config-server-implementation&quot;,
+    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;2&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_directory_selection&quot;: &quot;F:/IdeaProjects/astonCourse/src/main/java&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.archetype.catalogs&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "postgresql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="F:\IdeaProjects\astonCourse\src\main\resources" />
       <recent name="F:\IdeaProjects\astonCourse\src\main\resources\META-INF" />
     </key>
-  </component>
-  <component name="RunDashboard">
-    <option name="configurationStatuses">
-      <map>
-        <entry key="HttpClient.HttpRequestRunConfigurationType">
-          <value>
-            <map>
-              <entry key="generated-requests | #2" value="STOPPED" />
-            </map>
-          </value>
-        </entry>
-      </map>
-    </option>
   </component>
   <component name="RunManager" selected="Spring Boot.Main">
     <configuration name="email-service" type="Application" factoryName="Application">
@@ -583,7 +481,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="file refactor" />
     <MESSAGE value="file refactor 2" />
     <MESSAGE value="rebuild with DAO pattern" />
     <MESSAGE value="created integration test" />
@@ -608,7 +505,8 @@
     <MESSAGE value="fixing application.properties" />
     <MESSAGE value="исправил обновление пользователя, а так же поиск" />
     <MESSAGE value="fix controller test" />
-    <option name="LAST_COMMIT_MESSAGE" value="fix controller test" />
+    <MESSAGE value="1. Чистка кода&#10;2. Имплементация эврики&#10;3. Сделано по паттернам&#10;4. настроен паттерн transactional outbox" />
+    <option name="LAST_COMMIT_MESSAGE" value="1. Чистка кода&#10;2. Имплементация эврики&#10;3. Сделано по паттернам&#10;4. настроен паттерн transactional outbox" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
