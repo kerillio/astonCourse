@@ -4,20 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="fix root path">
-      <change afterPath="$PROJECT_DIR$/.idea/remote-targets.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/HATEOAS_assembler/UserModelAssembler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Controller/UserController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/DTO/UserViewDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/DTO/UserViewDto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Step2/Module2/Service/UserService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/static/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/app.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserControllerTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserServiceTest.java" afterDir="false" />
+    <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="fix test">
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/archived/app.2026-11-12.0.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,16 +19,16 @@
   <component name="DatabaseLocalColorSettings">
     <colors>
       <entry key="0029cb52-3d1d-4d3b-b3bf-4b21234b7cf1" value="" />
-      <entry key="26e0b106-07c0-4648-8de0-926633142600" value="" />
     </colors>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Interface" />
         <option value="Python Script" />
         <option value="Record" />
         <option value="Yaml OpenAPI version 3.1" />
+        <option value="Interface" />
+        <option value="Docker Compose" />
         <option value="Class" />
       </list>
     </option>
@@ -45,7 +36,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="springdoc-implementaion" />
+        <entry key="$PROJECT_DIR$" value="microservice-pattern-implementation" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -78,61 +69,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000336274758195" />
-      <entry key="MS500" value="1.1307300850090756" />
-      <entry key="S2" value="2.012919429657848" />
-      <entry key="S5" value="3.3440812477791257" />
-      <entry key="S10" value="4.35700215943398" />
-      <entry key="S30" value="5.467848206282921" />
-      <entry key="S60" value="5.996384339967853" />
-      <entry key="M2" value="6.533703264634902" />
-      <entry key="M5" value="11.523998259331664" />
-      <entry key="M10" value="25.457579906454228" />
-      <entry key="M15" value="38.409845867042286" />
-      <entry key="M30" value="66.12325401572707" />
-      <entry key="H1" value="100.42682760805894" />
-      <entry key="H2" value="161.89623097237143" />
-      <entry key="H4" value="288.08673396845876" />
-      <entry key="D1" value="1129.776324421946" />
-      <entry key="W1" value="2405.858833062036" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.431113396540341E-91" />
+      <entry key="S5" value="5.11028281636047E-37" />
+      <entry key="S10" value="9.9958081851764E-19" />
+      <entry key="S30" value="1.966295216722093E-6" />
+      <entry key="S60" value="0.0024125039305957063" />
+      <entry key="M2" value="0.08587175050971797" />
+      <entry key="M5" value="0.9163136871776502" />
+      <entry key="M10" value="3.107531916822321" />
+      <entry key="M15" value="5.945927640360455" />
+      <entry key="M30" value="19.696383253420688" />
+      <entry key="H1" value="59.895538124113095" />
+      <entry key="H2" value="143.64952633160567" />
+      <entry key="H4" value="303.1901823763779" />
+      <entry key="D1" value="1341.0212205262067" />
+      <entry key="W1" value="2891.3969663708835" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="7.75885873103638E-257" />
-      <entry key="MS500" value="7.114572248440896E-52" />
-      <entry key="S2" value="2.6069386184066484E-13" />
-      <entry key="S5" value="1.5067659830681169E-5" />
-      <entry key="S10" value="0.006340951062141426" />
-      <entry key="S30" value="0.378454445149892" />
-      <entry key="S60" value="1.0630492638432816" />
-      <entry key="M2" value="1.8064171341186728" />
-      <entry key="M5" value="3.4673598378804615" />
-      <entry key="M10" value="9.814998566791555" />
-      <entry key="M15" value="19.135929844522085" />
-      <entry key="M30" value="47.770021435112795" />
-      <entry key="H1" value="92.34402904140329" />
-      <entry key="H2" value="162.05911312467532" />
-      <entry key="H4" value="269.7475595665861" />
-      <entry key="D1" value="897.002240206434" />
-      <entry key="W1" value="1738.8712179105878" />
+      <entry key="MS100" value="1.0000003638895267" />
+      <entry key="MS500" value="1.05550662600606" />
+      <entry key="S2" value="1.7273520443443713" />
+      <entry key="S5" value="2.318540488113906" />
+      <entry key="S10" value="2.620587079012709" />
+      <entry key="S30" value="2.863714116532113" />
+      <entry key="S60" value="2.931938426874119" />
+      <entry key="M2" value="3.017730072372633" />
+      <entry key="M5" value="3.5576281445473414" />
+      <entry key="M10" value="5.649743881122798" />
+      <entry key="M15" value="9.185488366339378" />
+      <entry key="M30" value="24.079409363427626" />
+      <entry key="H1" value="52.65934129253814" />
+      <entry key="H2" value="97.24597309343854" />
+      <entry key="H4" value="190.7324852423711" />
+      <entry key="D1" value="927.220026875489" />
+      <entry key="W1" value="1970.8691447900542" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.4312501309313687E-4" />
-      <entry key="MS500" value="0.2268838085600165" />
-      <entry key="S2" value="1.272504712650002" />
-      <entry key="S5" value="2.8296329298009435" />
-      <entry key="S10" value="4.0384296083017945" />
-      <entry key="S30" value="5.700588866614602" />
-      <entry key="S60" value="6.966856636863766" />
-      <entry key="M2" value="8.283590012222254" />
-      <entry key="M5" value="14.95729285975751" />
-      <entry key="M10" value="35.23444881628227" />
-      <entry key="M15" value="57.50143019409188" />
-      <entry key="M30" value="113.84477344549529" />
-      <entry key="H1" value="192.72766183113703" />
-      <entry key="H2" value="323.9169867463626" />
-      <entry key="H4" value="557.7997973573301" />
-      <entry key="D1" value="2026.7569125738617" />
-      <entry key="W1" value="4144.72353694092" />
+      <entry key="MS100" value="4.122445889255139E-7" />
+      <entry key="MS500" value="0.05774856493875853" />
+      <entry key="S2" value="0.9019197187424116" />
+      <entry key="S5" value="1.8140749611170062" />
+      <entry key="S10" value="2.324204252655517" />
+      <entry key="S30" value="2.7530675609006603" />
+      <entry key="S60" value="2.8773467510515474" />
+      <entry key="M2" value="3.073807869290517" />
+      <entry key="M5" value="4.4585417877923685" />
+      <entry key="M10" value="8.74392390045848" />
+      <entry key="M15" value="15.116527585446358" />
+      <entry key="M30" value="43.75503446010839" />
+      <entry key="H1" value="112.53042710633406" />
+      <entry key="H2" value="240.87128621086518" />
+      <entry key="H4" value="493.89750897400836" />
+      <entry key="D1" value="2268.2189642955027" />
+      <entry key="W1" value="4862.258822420928" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -157,6 +148,7 @@
     "Docker.docker-compose.yml.main-service: Compose Deployment.executor": "Run",
     "Docker.docker-compose.yml.postgres: Compose Deployment.executor": "Run",
     "Docker.docker-compose.yml: Compose Deployment.executor": "Run",
+    "HTTP Request.generated-requests | #2.executor": "Run",
     "JUnit.RepositoryIntegrationIT.executor": "Run",
     "JUnit.RepositoryIntegrationTest.createAndDeleteUser.executor": "Run",
     "JUnit.RepositoryIntegrationTest.createAndFindManyByAge.executor": "Run",
@@ -223,7 +215,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Spring Boot.Main.executor": "Run",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "#27 on config-server-implementation",
     "git.auto.fetch.suggestion.counter": "2",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
@@ -258,6 +250,9 @@
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
+    </configuration>
+    <configuration name="generated-requests | #2" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/generated-requests.http" executionIdentifier="#2" index="2" runType="Run single request">
+      <method v="2" />
     </configuration>
     <configuration name="RepositoryIntegrationIT" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="astonCourse" />
@@ -444,17 +439,17 @@
       <list>
         <item itemvalue="JUnit.SmtpIT" />
         <item itemvalue="JUnit.RepositoryIntegrationIT" />
+        <item itemvalue="HTTP Request.generated-requests | #2" />
+        <item itemvalue="Docker.docker-compose.yml.postgres: Compose Deployment" />
         <item itemvalue="Docker.docker-compose.yml: Compose Deployment" />
-        <item itemvalue="JUnit.UserServiceTest" />
-        <item itemvalue="JUnit.UserControllerTest" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
@@ -471,6 +466,9 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName=".env" />
+  </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
       <map>
@@ -483,9 +481,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="file refactor" />
-    <MESSAGE value="file refactor 2" />
-    <MESSAGE value="rebuild with DAO pattern" />
     <MESSAGE value="created integration test" />
     <MESSAGE value="created unit test" />
     <MESSAGE value="created new integration test saveAndUpdateUser in UserDaoImplTest" />
@@ -508,7 +503,10 @@
     <MESSAGE value="fixing application.properties" />
     <MESSAGE value="исправил обновление пользователя, а так же поиск" />
     <MESSAGE value="fix controller test" />
-    <option name="LAST_COMMIT_MESSAGE" value="fix controller test" />
+    <MESSAGE value="1. Чистка кода&#10;2. Имплементация эврики&#10;3. Сделано по паттернам&#10;4. настроен паттерн transactional outbox" />
+    <MESSAGE value="small fix" />
+    <MESSAGE value="fix test" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix test" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -517,6 +515,11 @@
           <properties class="java.util.NoSuchElementException" package="java.util" />
           <option name="timeStamp" value="1" />
         </breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/Step2/Module2/SmtpIT.java</url>
+          <line>104</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>

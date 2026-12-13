@@ -1,0 +1,52 @@
+spring:
+  config:
+    import:
+      - optional:configserver:http://localhost:8888
+  cloud:
+    config:
+      enabled: false
+    import-check:
+      enabled: false
+  datasource:
+    url: "${DB_URL:jdbc:postgresql://localhost:5432/postgres}"
+    username: "$postgres"
+    password: "$1231"
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  kafka:
+    bootstrap-servers:
+      - ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    producer:
+      key-serializer: "org.apache.kafka.common.serialization.StringSerializer"
+      value-serializer: "org.apache.kafka.common.serialization.StringSerializer"
+      acks: all
+      properties:
+        [spring.json.add.type.headers]: false
+        [max.block.ms]: 3000
+    consumer:
+      group-id: "email-sender-group"
+      auto-offset-reset: earliest
+      key-deserializer: "org.apache.kafka.common.serialization.StringDeserializer"
+      value-deserializer: "org.apache.kafka.common.serialization.StringDeserializer"
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    use-root-path: false
+    path: /swagger-ui.html
+  default-consumes-media-type: application/json
+  default-produces-media-type: application/json
+
+eureka:
+  client:
+    service-url:
+      default-zone: "http://eureka-server:8761/eureka/"
+    enabled: true
+  instance:
+    prefer-ip-address: true

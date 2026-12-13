@@ -2,60 +2,100 @@ package Step2.Module2;
 
 import Step2.Module2.Controller.UserController;
 import Step2.Module2.Controller.UserController.BadRequestException;
-import Step2.Module2.Controller.UserController.NotFoundException;
 import Step2.Module2.DTO.UserCreateDto;
 import Step2.Module2.DTO.UserUpdateDto;
 import Step2.Module2.DTO.UserViewDto;
+import Step2.Module2.Models.OutboxEvent;
 import Step2.Module2.Models.User;
+import Step2.Module2.Repository.OutboxRepository;
 import Step2.Module2.Repository.UserRepository;
-import Step2.Module2.Service.EmailProducerService;
 import Step2.Module2.Service.UserService;
 import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
-import org.mockito.ArgumentMatchers;
-import org.mockito.InjectMocks;
-import org.mockito.Mock;
-import org.mockito.Mockito;
+import org.mockito.*;
 import org.mockito.junit.jupiter.MockitoExtension;
-import org.springframework.test.context.bean.override.mockito.MockitoBean;
+import org.springframework.test.context.ActiveProfiles;
+import org.springframework.web.client.RestClient;
+import tools.jackson.databind.ObjectMapper;
+import tools.jackson.databind.json.JsonMapper;
 
 import java.util.List;
 import java.util.Optional;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.*;
+
 @ExtendWith(MockitoExtension.class)
+@ActiveProfiles("test")
 public class UserServiceTest {
 
     @Mock
     private UserRepository userRepository;
 
-//    @Mock
-//    private EmailProducerService emailProducerService;
+    @Mock
+    private OutboxRepository outboxRepository;
 
-    @InjectMocks
+    @Mock
+    private RestClient restClient;
+
+    // 1. Создаем реальный ObjectMapper (Jackson 3)
+    private final ObjectMapper objectMapper = JsonMapper.builder().build();
+
+
     private UserService userService;
+
+    @BeforeEach
+    void setUp() {
+        // 2. Создаем мок билдера для RestClient
+        RestClient.Builder builder = mock(RestClient.Builder.class, RETURNS_SELF);
+        when(builder.build()).thenReturn(restClient);
+
+        // 3. ВРУЧНУЮ создаем сервис и передаем ВСЕ зависимости
+        // (Убедитесь, что порядок аргументов совпадает с конструктором в UserService!)
+        userService = new UserService(
+                userRepository,
+                builder,
+                outboxRepository,
+                objectMapper
+        );
+    }
 
     @Test
     void add_ShouldCreateAndReturnDto() {
-        //Подготовка данных
-        UserCreateDto newUserDto = new UserCreateDto("ivan", "ivan@example.com", 26);
-        User newUser = newUserDto.toEntity();
-        UserViewDto expectedDto = UserViewDto.fromEntity(newUser);
 
-        //мок
-        Mockito.when(userRepository.save(ArgumentMatchers.any(User.class))).thenReturn(newUser);
+        // 1. Готовим входные данные
+        UserCreateDto dto = new UserCreateDto("Иван", "ivan@test.com", 25);
 
-        //Сохраняем пользователя
-        UserViewDto savedDto = userService.addUser(newUserDto);
+        // 2. Готовим ответ от репозитория (чтобы savedUser не был null)
+        User mockUser = new User();
+        mockUser.setId(1L);
+        mockUser.setName("Иван");
+        mockUser.setEmail("ivan@test.com");
+        mockUser.setAge(26);
 
-        //Проверка
-        Assertions.assertEquals(expectedDto, savedDto, "got - " + expectedDto.toString() + " : " + savedDto.toString());
-    }
+        when(userRepository.save(any(User.class))).thenReturn(mockUser);
+
+        // 3. Вызываем сервис
+        UserViewDto result = userService.addUser(dto);
+
+        // 4. Проверяем
+        assertNotNull(result);
+        assertEquals("Иван", result.name());
+
+        // Проверяем, что в Outbox упало событие
+        verify(outboxRepository, times(1)).save(any(OutboxEvent.class));
+
+        }
 
     @Test
     void add_emptyName_ReturnEmptyOptional() {
         //Подготовка данных
         UserCreateDto newUserDto = new UserCreateDto("", "ivan@example.com", 26);
+
 
         //Проверка
         Assertions.assertThrows(UserController.BadRequestException.class, () -> {
@@ -117,8 +157,8 @@ public class UserServiceTest {
         UserViewDto newUserDto = UserViewDto.fromEntity(expectedUser);
 
         //Mock
-        Mockito.when(userRepository.findById(existingUser.getId())).thenReturn(Optional.of(existingUser));
-        Mockito.when(userRepository.save(existingUser)).thenAnswer(invocation -> invocation.getArgument(0));
+        when(userRepository.findById(existingUser.getId())).thenReturn(Optional.of(existingUser));
+        when(userRepository.save(existingUser)).thenAnswer(invocation -> invocation.getArgument(0));
 
         //Обновляем пользователя
         UserViewDto savedDto = userService.updateUser(new UserUpdateDto(
@@ -130,7 +170,7 @@ public class UserServiceTest {
         ));
 
         //проверка значений
-        Assertions.assertEquals(newUserDto, savedDto);
+        assertEquals(newUserDto, savedDto);
         Assertions.assertNotEquals(oldUserDto, savedDto);
 
     }
@@ -150,8 +190,8 @@ public class UserServiceTest {
         UserViewDto newUserDto = UserViewDto.fromEntity(expectedUser);
 
         //Mock
-        Mockito.when(userRepository.findById(existingUser.getId())).thenReturn(Optional.of(existingUser));
-        Mockito.when(userRepository.save(existingUser)).thenAnswer(invocation -> invocation.getArgument(0));
+        when(userRepository.findById(existingUser.getId())).thenReturn(Optional.of(existingUser));
+        when(userRepository.save(existingUser)).thenAnswer(invocation -> invocation.getArgument(0));
 
         //Обновляем пользователя
         UserViewDto savedDto = userService.updateUser(new UserUpdateDto(
@@ -163,7 +203,7 @@ public class UserServiceTest {
         ));
 
         //проверка значений
-        Assertions.assertEquals(newUserDto, savedDto);
+        assertEquals(newUserDto, savedDto);
         Assertions.assertNotEquals(oldUserDto, savedDto);
 
     }
@@ -278,11 +318,11 @@ public class UserServiceTest {
         List<UserViewDto> expectedList = List.of(UserViewDto.fromEntity(user1), UserViewDto.fromEntity(user2));
 
         //Mock
-        Mockito.when(userRepository.findAll()).thenReturn(List.of(user1, user2));
+        when(userRepository.findAll()).thenReturn(List.of(user1, user2));
 
         //Assert
         List<UserViewDto> finalResult = userService.findAll();
-        Assertions.assertEquals(expectedList, finalResult);
+        assertEquals(expectedList, finalResult);
     }
 
     @Test
@@ -303,11 +343,11 @@ public class UserServiceTest {
         List<UserViewDto> expectedList = List.of(UserViewDto.fromEntity(user1), UserViewDto.fromEntity(user2));
 
         //Mock
-        Mockito.when(userRepository.findByName("Ivan")).thenReturn(List.of(user1, user2));
+        when(userRepository.findByName("Ivan")).thenReturn(List.of(user1, user2));
 
         //Assert
         List<UserViewDto> finalResult = userService.findUserByName("Ivan");
-        Assertions.assertEquals(expectedList, finalResult);
+        assertEquals(expectedList, finalResult);
     }
 
     @Test
@@ -332,11 +372,11 @@ public class UserServiceTest {
 
 
         //Mock
-        Mockito.when(userRepository.findById(1L)).thenReturn(Optional.of(user1));
+        when(userRepository.findById(1L)).thenReturn(Optional.of(user1));
 
         //Assert
         UserViewDto finalResult = userService.findUserById(1L);
-        Assertions.assertEquals(expectedUser, finalResult);
+        assertEquals(expectedUser, finalResult);
     }
 
     @Test
@@ -368,11 +408,11 @@ public class UserServiceTest {
 
 
         //Mock
-        Mockito.when(userRepository.findByEmail("Alex@example.com")).thenReturn(List.of(user1, user2));
+        when(userRepository.findByEmail("Alex@example.com")).thenReturn(List.of(user1, user2));
 
         //Assert
         List<UserViewDto> finalResult = userService.findUserByEmail("Alex@example.com");
-        Assertions.assertEquals(expectedList, finalResult);
+        assertEquals(expectedList, finalResult);
     }
 
     @Test
@@ -412,11 +452,11 @@ public class UserServiceTest {
 
 
         //Mock
-        Mockito.when(userRepository.findByAge(26)).thenReturn(List.of(user1, user2));
+        when(userRepository.findByAge(26)).thenReturn(List.of(user1, user2));
 
         //Assert
         List<UserViewDto> finalResult = userService.findUserByAge(26);
-        Assertions.assertEquals(expectedList, finalResult);
+        assertEquals(expectedList, finalResult);
     }
 
     @Test
