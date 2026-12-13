@@ -64,7 +64,7 @@ public class UserService {
 
     @Transactional
     public UserViewDto addUser(UserCreateDto dto) {
-        if (dto.name().isEmpty()) {
+        if (dto.name().isEmpty() || dto.name().length() < 1) {
             throw new UserController.BadRequestException();
         } else if (dto.age() != null && dto.age() < 1) {
             throw new UserController.BadRequestException();

@@ -102,6 +102,7 @@ public class SmtpIT {
         assertThat(record.headers().lastHeader("__TypeId__")).isNull();
 
         //5. Десериализуем JSON обратно в объект и сверяем все поля
+        System.out.println("RAW JSON FROM KAFKA: " + record.value());
         EmailMessageDto emailDto = objectMapper.readValue(record.value(), EmailMessageDto.class);
         Assertions.assertEquals(to, emailDto.to());
         Assertions.assertEquals(subject, emailDto.subject());

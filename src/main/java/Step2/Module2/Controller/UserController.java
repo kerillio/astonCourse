@@ -278,7 +278,7 @@ public class UserController {
     @DeleteMapping("/id/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     public ResponseEntity<Void> deleteUser(@PathVariable Long id) {
-        UserViewDto dto = userService.findUserById(id);
+        userService.removeUserById(id);
         return ResponseEntity.noContent().build();
     }
 
@@ -288,7 +288,7 @@ public class UserController {
     public ResponseEntity<Map<String, String>> handleNotFound(NoSuchElementException ex) {
         return ResponseEntity
                 .status(HttpStatus.NOT_FOUND)
-                .body(Map.of("error", ex.getMessage()));
+                .body(Map.of("error", "User not found"));
     }
 
     @ResponseStatus(HttpStatus.NOT_FOUND)

@@ -7,13 +7,16 @@ import Step2.Module2.DTO.UserCreateDto;
 import Step2.Module2.DTO.UserUpdateDto;
 import Step2.Module2.DTO.UserViewDto;
 import Step2.Module2.Models.User;
+import Step2.Module2.Repository.UserRepository;
 import Step2.Module2.Service.EmailProducerService;
 import Step2.Module2.Service.UserService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
 import org.springframework.context.annotation.Import;
 import org.springframework.http.MediaType;
+import org.springframework.test.context.ActiveProfiles;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.web.servlet.MockMvc;
 import tools.jackson.databind.ObjectMapper;
@@ -22,8 +25,6 @@ import java.util.List;
 import java.util.Optional;
 
 import static org.mockito.ArgumentMatchers.any;
-import static org.mockito.ArgumentMatchers.eq;
-import static org.mockito.Mockito.doNothing;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
@@ -39,8 +40,8 @@ public class UserControllerTest {
     @Autowired
     private ObjectMapper objectMapper;
 
-    @Autowired
-    private UserModelAssembler assembler;
+    @MockitoBean
+    UserRepository userRepository;
 
     @MockitoBean
     private UserService userService;
@@ -116,7 +117,14 @@ public class UserControllerTest {
 
     @Test
     void shouldDeleteUserAndReturn204NoContent() throws Exception {
-        when(userService.removeUserById(1L)).thenReturn(false);
+        User testUser = new User();
+        testUser.setId(1L);
+        testUser.setName("1");
+        testUser.setEmail("1@1");
+        testUser.setAge(1);
+
+        when(userRepository.findById(1L)).thenReturn(Optional.of(testUser));
+        when(userService.removeUserById(1L)).thenReturn(true);
 
         mockMvc.perform(delete("/api/users/id/{id}", 1L))
                 .andExpect(status().isNoContent());
