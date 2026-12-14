@@ -5,10 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3abc8a98-bde7-4749-92a5-40f97a4d5931" name="Changes" comment="fix ci">
-      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/logs/archived/app.2026-11-12.0.log" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/Step2/Module2/UserControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,61 +66,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000002391" />
-      <entry key="S2" value="1.0025999955126499" />
-      <entry key="S5" value="1.2702431687652984" />
-      <entry key="S10" value="2.272813668604561" />
-      <entry key="S30" value="4.57805716855175" />
-      <entry key="S60" value="5.633340655898797" />
-      <entry key="M2" value="6.27510480013483" />
-      <entry key="M5" value="6.9220431126553335" />
-      <entry key="M10" value="8.384542225639711" />
-      <entry key="M15" value="10.617243244348561" />
-      <entry key="M30" value="22.527316999557822" />
-      <entry key="H1" value="60.24242071728751" />
-      <entry key="H2" value="142.4564347244655" />
-      <entry key="H4" value="301.4245529417599" />
-      <entry key="D1" value="1341.4839943836841" />
-      <entry key="W1" value="2896.3793523698873" />
+      <entry key="MS100" value="1.0009895825058188" />
+      <entry key="MS500" value="1.596826371740506" />
+      <entry key="S2" value="3.8934925070884203" />
+      <entry key="S5" value="5.405720015641882" />
+      <entry key="S10" value="6.126334169343962" />
+      <entry key="S30" value="6.689637422227709" />
+      <entry key="S60" value="6.842398136762774" />
+      <entry key="M2" value="6.9494462813168365" />
+      <entry key="M5" value="7.773176263598985" />
+      <entry key="M10" value="9.843538314368933" />
+      <entry key="M15" value="12.172031701079758" />
+      <entry key="M30" value="22.73383400573624" />
+      <entry key="H1" value="57.35187237162849" />
+      <entry key="H2" value="137.24040608505254" />
+      <entry key="H4" value="295.2117493719345" />
+      <entry key="D1" value="1338.4998937884955" />
+      <entry key="W1" value="2900.289998314907" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="3.7152180127973876E-92" />
-      <entry key="S5" value="4.9917871924278215E-37" />
-      <entry key="S10" value="1.2159599880902195E-18" />
-      <entry key="S30" value="2.2170214247087077E-6" />
-      <entry key="S60" value="0.0025797341948996157" />
-      <entry key="M2" value="0.08951389360859367" />
-      <entry key="M5" value="0.8710529885622976" />
-      <entry key="M10" value="2.795572579029064" />
-      <entry key="M15" value="5.746414189004675" />
-      <entry key="M30" value="19.045534581202872" />
-      <entry key="H1" value="46.832688612792126" />
-      <entry key="H2" value="91.70826151654322" />
-      <entry key="H4" value="185.22221984339959" />
-      <entry key="D1" value="922.7007483383344" />
-      <entry key="W1" value="1969.4939790890917" />
+      <entry key="MS500" value="1.6832998987075507E-96" />
+      <entry key="S2" value="1.2618385105335085E-24" />
+      <entry key="S5" value="3.7318662313899674E-10" />
+      <entry key="S10" value="2.6686805859558413E-5" />
+      <entry key="S30" value="0.047179535614923926" />
+      <entry key="S60" value="0.30696807611500926" />
+      <entry key="M2" value="0.783818860942837" />
+      <entry key="M5" value="1.4759746934745683" />
+      <entry key="M10" value="2.6115237434615532" />
+      <entry key="M15" value="4.570075666892274" />
+      <entry key="M30" value="15.185393161592671" />
+      <entry key="H1" value="41.08428692680235" />
+      <entry key="H2" value="85.81388288025482" />
+      <entry key="H4" value="179.0879385387773" />
+      <entry key="D1" value="917.8309494514729" />
+      <entry key="W1" value="1969.39290409883" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9592641193252643" />
-      <entry key="MS500" value="0.9917167307385311" />
-      <entry key="S2" value="1.0005181606171762" />
-      <entry key="S5" value="1.2692162250168115" />
-      <entry key="S10" value="2.2719324271190264" />
-      <entry key="S30" value="4.577481367742919" />
-      <entry key="S60" value="5.635515964938429" />
-      <entry key="M2" value="6.363537987294582" />
-      <entry key="M5" value="7.789241492292592" />
-      <entry key="M10" value="11.173465148960144" />
-      <entry key="M15" value="16.354314439118752" />
-      <entry key="M30" value="41.5564184540563" />
-      <entry key="H1" value="107.05335532998947" />
-      <entry key="H2" value="234.14185820657966" />
-      <entry key="H4" value="486.6223391467112" />
-      <entry key="D1" value="2264.1625679190706" />
-      <entry key="W1" value="4865.8660477611065" />
+      <entry key="MS100" value="0.00855674966218195" />
+      <entry key="MS500" value="0.9700171812354177" />
+      <entry key="S2" value="3.672535756268475" />
+      <entry key="S5" value="5.3100036087318285" />
+      <entry key="S10" value="6.077138743387502" />
+      <entry key="S30" value="6.718942573358751" />
+      <entry key="S60" value="7.137154472075534" />
+      <entry key="M2" value="7.724143362824562" />
+      <entry key="M5" value="9.243553494445356" />
+      <entry key="M10" value="12.44985845208667" />
+      <entry key="M15" value="16.735498577286833" />
+      <entry key="M30" value="37.906673349921135" />
+      <entry key="H1" value="98.41742695795395" />
+      <entry key="H2" value="223.03313142755434" />
+      <entry key="H4" value="474.27618557681024" />
+      <entry key="D1" value="2256.3088100782034" />
+      <entry key="W1" value="4869.675623139882" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -140,102 +137,102 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main.executor": "Run",
-    "Docker.Dockerfile.executor": "Run",
-    "Docker.docker-compose.yml.kafka: Compose Deployment.executor": "Run",
-    "Docker.docker-compose.yml.main-service: Compose Deployment.executor": "Run",
-    "Docker.docker-compose.yml.postgres: Compose Deployment.executor": "Run",
-    "Docker.docker-compose.yml: Compose Deployment.executor": "Run",
-    "HTTP Request.generated-requests | #2.executor": "Run",
-    "JUnit.RepositoryIntegrationIT.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.createAndDeleteUser.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.createAndFindManyByAge.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.createAndFindManyByName.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.createAndUpdateEmail.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.invalidIdException.executor": "Run",
-    "JUnit.RepositoryIntegrationTest.invalidNameException.executor": "Run",
-    "JUnit.RepositryIntegrationTest.createAndFindUser.executor": "Debug",
-    "JUnit.RepositryIntegrationTest.createAndUpdateEmail.executor": "Run",
-    "JUnit.RepositryIntegrationTest.createAndUpdateName.executor": "Run",
-    "JUnit.RepositryIntegrationTest.executor": "Run",
-    "JUnit.SmtpIT.executor": "Run",
-    "JUnit.SmtpIntegrationTest.executor": "Run",
-    "JUnit.UserControllerTest.executor": "Run",
-    "JUnit.UserControllerTest.shouldDeleteUserAndReturn204NoContent.executor": "Run",
-    "JUnit.UserControllerTest.shouldReturn404WhenUserIsNotFound.executor": "Run",
-    "JUnit.UserControllerTest.shouldSearchUserByName.executor": "Run",
-    "JUnit.UserControllerTest.shouldUpdateUserAndReturn200.executor": "Run",
-    "JUnit.UserDaoImplTest.executor": "Run",
-    "JUnit.UserDaoImplTest.saveAndFindUser.executor": "Run",
-    "JUnit.UserServiceTest.add_emptyName_ReturnEmptyOptional.executor": "Run",
-    "JUnit.UserServiceTest.create_ShouldCreateAndReturnDto.executor": "Run",
-    "JUnit.UserServiceTest.emptyNameReturnEmptyOptional.executor": "Run",
-    "JUnit.UserServiceTest.executor": "Run",
-    "JUnit.UserServiceTest.find_IncorrectEmailException.executor": "Run",
-    "JUnit.UserServiceTest.find_InvalidEageException.executor": "Run",
-    "JUnit.UserServiceTest.find_InvalidEmailException.executor": "Run",
-    "JUnit.UserServiceTest.find_InvalidNameException.executor": "Run",
-    "JUnit.UserServiceTest.find_findAll.executor": "Run",
-    "JUnit.UserServiceTest.find_findByAge.executor": "Run",
-    "JUnit.UserServiceTest.find_findByEmail.executor": "Run",
-    "JUnit.UserServiceTest.find_findById.executor": "Run",
-    "JUnit.UserServiceTest.find_findByName.executor": "Run",
-    "JUnit.UserServiceTest.incorrectAge_ReturnEmptyOptional.executor": "Run",
-    "JUnit.UserServiceTest.remove_InvalidIdException.executor": "Run",
-    "JUnit.UserServiceTest.remove_NullPointerException.executor": "Run",
-    "JUnit.UserServiceTest.update_EmptyEmailException.executor": "Run",
-    "JUnit.UserServiceTest.update_EmptyNameException.executor": "Run",
-    "JUnit.UserServiceTest.update_InvalidAgeException.executor": "Run",
-    "JUnit.UserServiceTest.update_InvalidEmailException.executor": "Run",
-    "JUnit.UserServiceTest.update_UpdateEmailReturnNewDto.executor": "Run",
-    "JUnit.UserServiceTest.update_UpdateNameReturnNewDto.executor": "Run",
-    "Json OpenAPI version 3": "Yaml OpenAPI version 3.1",
-    "Maven.Main.executor": "Run",
-    "Maven.UserDaoImplTest.executor": "Run",
-    "Maven.UserDaoImplTest.saveAndUpdateUser.executor": "Run",
-    "Maven.UserServiceTest.executor": "Run",
-    "Maven.astonCourse [clean].executor": "Run",
-    "Maven.astonCourse [compile].executor": "Run",
-    "Maven.astonCourse [deploy].executor": "Run",
-    "Maven.astonCourse [process-test-classes].executor": "Run",
-    "Maven.astonCourse [test].executor": "Run",
-    "Maven.astonCourse [validate].executor": "Run",
-    "Maven.astonCourse [verify].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.Main.executor": "Run",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "#28 on fix-ci",
-    "git.auto.fetch.suggestion.counter": "2",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_directory_selection": "F:/IdeaProjects/astonCourse/src/main/java",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "reference.settings.project.maven.archetype.catalogs"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.Dockerfile.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.docker-compose.yml.kafka: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.docker-compose.yml.main-service: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.docker-compose.yml.postgres: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.docker-compose.yml: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.generated-requests | #2.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationIT.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.createAndDeleteUser.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.createAndFindManyByAge.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.createAndFindManyByName.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.createAndUpdateEmail.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.invalidIdException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositoryIntegrationTest.invalidNameException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositryIntegrationTest.createAndFindUser.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.RepositryIntegrationTest.createAndUpdateEmail.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositryIntegrationTest.createAndUpdateName.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RepositryIntegrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.SmtpIT.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.SmtpIntegrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerTest.shouldDeleteUserAndReturn204NoContent.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerTest.shouldReturn404WhenUserIsNotFound.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerTest.shouldSearchUserByName.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerTest.shouldUpdateUserAndReturn200.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserDaoImplTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserDaoImplTest.saveAndFindUser.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.add_emptyName_ReturnEmptyOptional.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.create_ShouldCreateAndReturnDto.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.emptyNameReturnEmptyOptional.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_IncorrectEmailException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_InvalidEageException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_InvalidEmailException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_InvalidNameException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_findAll.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_findByAge.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_findByEmail.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_findById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.find_findByName.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.incorrectAge_ReturnEmptyOptional.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.remove_InvalidIdException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.remove_NullPointerException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.update_EmptyEmailException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.update_EmptyNameException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.update_InvalidAgeException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.update_InvalidEmailException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.update_UpdateEmailReturnNewDto.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserServiceTest.update_UpdateNameReturnNewDto.executor&quot;: &quot;Run&quot;,
+    &quot;Json OpenAPI version 3&quot;: &quot;Yaml OpenAPI version 3.1&quot;,
+    &quot;Maven.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.UserDaoImplTest.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.UserDaoImplTest.saveAndUpdateUser.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.UserServiceTest.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [deploy].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [process-test-classes].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [test].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [validate].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.astonCourse [verify].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.Main.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;#28 on fix-ci&quot;,
+    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;2&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_directory_selection&quot;: &quot;F:/IdeaProjects/astonCourse/src/main/java&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.archetype.catalogs&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "postgresql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="F:\IdeaProjects\astonCourse\src\main\resources" />
